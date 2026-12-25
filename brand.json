@@ -1,0 +1,12 @@
+{
+  "app_name": "Altair",
+  "description": "Altair Remote Desktop",
+  "company": "PT Ruang Integrasi Teknologi Indonesia",
+  "year": "2026",
+  "website": "https://altairremote.com",
+  "privacy_url": "https://altairremote.com/privacy",
+  "domain": "altairremote.com",
+  "rendezvous_server": "relay.altairremote.com",
+  "public_key": "sqh0YbhQQD1ZCDs2DLDuJStIuMm8wK0r9DukjCZuMAc=",
+  "android_application_id": "com.altairremote.app"
+}

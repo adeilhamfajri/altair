@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Altair Web: control a computer from your browser</title>
+<meta name="description" content="Enter an Altair ID and control that computer from any modern browser. Nothing to install on this device.">
+<meta name="theme-color" content="#05060f">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="altair.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="home">
+  <header><a class="brand" href="https://altairremote.com"><img src="altair.svg" alt="" width="36" height="36">Altair</a><span id="account" hidden><span id="email"></span><button id="signout">Sign out</button></span></header>
+  <section class="card">
+    <h1>Control a computer from here</h1>
+    <p class="lead">Open Altair on that computer and enter the ID it shows.</p>
+    <div id="signin" hidden>
+      <a class="primary" href="/auth/login">Continue with Google</a>
+      <p class="why">Sign-in keeps strangers from trying other people's computers. We see only your email address.</p>
+    </div>
+    <p id="notsigned" role="alert" hidden></p>
+    <form id="connect" novalidate hidden>
+      <label for="id">Altair ID</label>
+      <div class="row">
+        <input id="id" inputmode="numeric" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="123 456 789" autofocus>
+        <button class="primary">Connect</button>
+      </div>
+      <p id="message" role="alert"></p>
+    </form>
+    <div id="recent" hidden><h2>Recent on this device</h2><ul></ul></div>
+  </section>
+  <section class="card pro" id="pro" hidden>
+    <h2 id="proTitle"></h2>
+    <p class="lead" id="proText"></p>
+    <div id="currency" role="group" aria-label="Currency" hidden><button data-c="USD">US dollar</button><button data-c="IDR">Rupiah</button></div>
+    <div id="plans"></div>
+    <p class="why" id="proHow"></p>
+    <p id="proError" role="alert"></p>
+  </section>
+  <p class="warn">Only connect to computers you own or were invited to. Never give your ID and password to someone who called you.</p>
+  <footer>Based on RustDesk, licensed under AGPL-3.0. <a href="https://altairremote.com">altairremote.com</a> <a href="https://altairremote.com/terms">Terms</a> <a href="https://altairremote.com/privacy">Privacy</a> <a href="https://altairremote.com/refunds">Refunds</a></footer>
+</main>
+
+<div id="session" hidden>
+  <div id="bar" role="toolbar" aria-label="Session">
+    <span id="who"></span>
+    <select id="displays" aria-label="Screen" hidden></select>
+    <select id="quality" aria-label="Picture quality"><option value="Best">Sharp</option><option value="Balanced" selected>Balanced</option><option value="Low">Fast</option></select>
+    <select id="keys" aria-label="Send keys"><option value="">Keys</option></select>
+    <button id="keyboard" title="On-screen keyboard">Keyboard</button>
+    <button id="full">Full screen</button>
+    <button id="end" class="danger">Disconnect</button>
+  </div>
+  <button id="toggle" aria-label="Show or hide the toolbar" aria-expanded="true"></button>
+  <div id="stage"><canvas id="screen" tabindex="0" aria-label="Remote screen"></canvas></div>
+  <textarea id="typing" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Type on the remote computer"></textarea>
+  <div id="wait"><div class="orbit"></div><p id="phase"></p><button id="cancel">Cancel</button></div>
+  <div id="notice" role="status" hidden></div>
+  <div id="meter" role="timer" hidden></div>
+</div>
+
+<dialog id="ad" aria-label="Advertisement">
+  <a id="posterLink" target="_blank" rel="noopener noreferrer"><img id="poster" alt=""></a>
+  <div id="adBar"><span><b>Ad</b> <span id="adText"></span></span><button id="adEnd" class="danger">Disconnect</button><button id="adNext" class="primary" disabled></button></div>
+</dialog>
+<dialog id="ask">
+  <form method="dialog" novalidate>
+    <h2 id="askTitle"></h2><p id="askText"></p>
+    <label id="askLabel" for="secret"></label>
+    <input id="secret" autocomplete="off">
+    <p id="askError" role="alert"></p>
+    <menu><button type="button" id="askCancel">Cancel</button><button class="primary" id="askOk"></button></menu>
+  </form>
+</dialog>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

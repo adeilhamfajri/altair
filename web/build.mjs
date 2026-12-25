@@ -1,0 +1,11 @@
+import { build } from 'esbuild';
+import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+const root = new URL('.', import.meta.url).pathname;
+const brand = JSON.parse(await readFile(root + '../brand.json', 'utf8'));
+if (atob(brand.public_key).length !== 32) throw new Error('brand.json has no valid public_key');
+await rm(root + 'dist', { recursive: true, force: true });
+await mkdir(root + 'dist');
+await build({ entryPoints: [root + 'src/app.js', root + 'src/admin.js'], bundle: true, minify: true, format: 'esm', target: ['chrome107', 'safari16.4', 'firefox130'], outdir: root + 'dist', legalComments: 'linked', logLevel: 'warning' });
+for (const f of ['index.html', 'admin.html', 'app.css']) await copyFile(root + 'src/' + f, root + 'dist/' + f);
+await copyFile(root + '../assets/altair-mark.svg', root + 'dist/altair.svg');
+await writeFile(root + 'dist/config.js', (await readFile(root + 'src/config.js', 'utf8')).replace('__KEY__', brand.public_key));

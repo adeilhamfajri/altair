@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Admin iklan - Altair</title>
+<link rel="icon" href="altair.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="home">
+  <header><a class="brand" href="/"><img src="altair.svg" alt="" width="36" height="36">Altair</a><span id="account"><span id="email"></span></span></header>
+  <section class="card admin" id="door" hidden><h1>Admin iklan</h1><p class="lead" id="doorText"></p><a class="primary" href="/auth/login" id="doorIn">Masuk dengan Google</a></section>
+  <section class="card admin" id="panel" hidden>
+    <h1>Iklan untuk pengguna Free</h1>
+    <label class="switch"><input type="checkbox" id="on"><span id="state"></span></label>
+    <fieldset id="times">
+      <div><label for="seconds">Lama iklan (detik)</label><input id="seconds" type="number" min="5" max="120"></div>
+      <div><label for="minutes">Waktu pakai per iklan (menit)</label><input id="minutes" type="number" min="1" max="240"></div>
+      <div><label for="warn">Pengingat sebelum habis (detik)</label><input id="warn" type="number" min="10" max="300"></div>
+    </fieldset>
+    <p id="said" role="status"></p>
+    <div id="list"></div>
+    <div class="item"><button id="add">Tambah poster</button></div>
+  </section>
+</main>
+<template id="item"><div class="item">
+  <label class="switch"><input type="checkbox" class="on"><span>Tayangkan poster ini</span></label>
+  <div class="pics">
+    <label class="pic"><input type="file" accept="image/png,image/jpeg,image/webp" class="wide"><span>Pilih gambar mendatar<br>1920 x 1080</span></label>
+    <label class="pic"><input type="file" accept="image/png,image/jpeg,image/webp" class="tall"><span>Pilih gambar tegak untuk HP<br>1080 x 1920 (opsional)</span></label>
+  </div>
+  <fieldset><div><label>Nama poster<input class="name" maxlength="80"></label></div><div><label>Tautan saat diklik<input class="link" type="url" placeholder="https://"></label></div><div><label>Ditampilkan kepada<select class="lang"><option value="">Semua pengunjung</option><option value="id">Pengunjung Indonesia</option><option value="en">Pengunjung luar negeri</option></select></label></div></fieldset>
+  <div class="foot"><span></span><button class="danger remove">Hapus poster</button></div>
+</div></template>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
