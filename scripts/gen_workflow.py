@@ -245,7 +245,7 @@ def build(src):
         'else\n  brew install llvm create-dmg\nfi\n')
     s = step(mac, "create unsigned dmg")
     r = sub(s["run"], "RustDesk.app", f"{APP}.app", 3)
-    s["run"] = sub(r, " rustdesk-${{", f" {APP}-${{{{").replace("}}-${{ matrix.job.arch }}.dmg", "}}-macos-${{ matrix.job.arch }}.dmg")
+    s["run"] = sub(r, " rustdesk-${{", f" {APP}-${{{{").replace("}}-${{ matrix.job.arch }}.dmg", "}}-macos-${{ matrix.job.arch == 'aarch64' && 'apple-silicon' || 'intel' }}.dmg")
     # build.py adds a program after Xcode has sealed the app. macOS calls an app with a broken seal "damaged"
     # and offers no way around that, so seal it again. There is no Apple certificate yet, hence "-".
     app = f"flutter/build/macos/Build/Products/Release/{APP}.app"

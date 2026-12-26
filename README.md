@@ -1,8 +1,8 @@
 # Altair
 
-Open-source remote desktop for Windows, Android and the browser: [altairremote.com](https://altairremote.com)
+Open-source remote desktop for Windows, macOS, Linux, Android and the browser: [altairremote.com](https://altairremote.com)
 
-**Download:** see [Releases](https://github.com/adeilhamfajri/altair/releases/latest). Windows 10 or later, 64-bit. The Android app is still in closed testing.
+**Download:** see [Releases](https://github.com/adeilhamfajri/altair/releases/latest). Windows 10 or later (64-bit), macOS (Apple chip or Intel) and Linux (64-bit, .deb and .rpm). The Android app is still in closed testing.
 
 Altair is based on [RustDesk](https://github.com/rustdesk/rustdesk) and uses its connection protocol. It is a separate product and is not made or endorsed by the RustDesk team.
 
@@ -23,7 +23,7 @@ The complete, already modified source of each version is attached to its release
 
 ## Build
 
-**Windows and Android:** fork this repository, then run **Actions → Build Altair**. To get the modified source on your own machine:
+**Windows, macOS, Linux and Android:** fork this repository, then run **Actions → Build Altair**. To get the modified source on your own machine:
 
 ```sh
 git clone --recursive https://github.com/rustdesk/rustdesk altair-src

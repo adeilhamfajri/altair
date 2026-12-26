@@ -16,17 +16,26 @@ jobs:
     steps:
       - name: Collect the files of that build
         run: |
-          gh run download "$RUN" -n Altair-windows-x86_64 -n Altair-source -D dl
+          gh run download "$RUN" -n Altair-windows-x86_64 -n Altair-linux-x86_64 -n Altair-macos-aarch64 -n Altair-macos-x86_64 -n Altair-source -D dl
           mkdir out && find dl -type f -exec mv {} out/ \;
-          cd out && ls -l && test "$(ls | wc -l)" = 2
+          cd out && ls -l && test "$(ls | wc -l)" = 7
           sha256sum * | tee SHA256SUMS.txt
       - name: Publish
         run: |
           sha=$(gh api "repos/$GH_REPO/actions/runs/$RUN" --jq .head_sha)
           cat > notes.md <<'N'
-          Altair for Windows 10 or later, 64-bit.
+          | Your computer | File |
+          |---|---|
+          | Windows 10 or later, 64-bit | `Altair-*-x86_64.exe` |
+          | Ubuntu, Debian, Linux Mint, 64-bit | `Altair-*-linux-x86_64.deb` |
+          | Fedora and relatives, 64-bit | `Altair-*-linux-x86_64.rpm` |
+          | openSUSE, 64-bit | `Altair-*-linux-x86_64-suse.rpm` |
+          | Mac with an Apple chip (M1 or later), macOS 12.3 or later | `Altair-*-macos-apple-silicon.dmg` |
+          | Mac with an Intel chip | `Altair-*-macos-intel.dmg` |
 
-          - Windows may say "Unknown publisher": the file does not have a code signing certificate yet. Compare it with `SHA256SUMS.txt` if you want to be sure it is the file built here.
+          - Windows may say "Unknown publisher": the file does not have a code signing certificate yet.
+          - macOS blocks the first start, because the app is not registered with Apple yet. Open System Settings > Privacy & Security, scroll down and press "Open Anyway".
+          - `SHA256SUMS.txt` lets you check that a file is the one built here.
           - `Altair-*-source.tar.gz` is the complete source of this version (AGPL-3.0). Altair is based on RustDesk.
           N
           gh release create "$TAG" out/* --target "$sha" --title "Altair ${TAG#v}" --notes-file notes.md
