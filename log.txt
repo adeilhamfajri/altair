@@ -1,0 +1,47 @@
+[2026-12-26 04:42:02.040896 +00:00] INFO [src/server.rs:776] server not started: No such file or directory (os error 2), no_server: false
+[2026-12-26 04:42:02.043449 +00:00] INFO [src/server.rs:781] try start server
+[2026-12-26 04:42:02.045921 +00:00] INFO [src/ipc.rs:776] Started ipc server at path: /tmp/Altair-501/ipc
+[2026-12-26 04:42:02.046903 +00:00] WARN [libs/hbb_common/src/config.rs:797] ID is invalid, generating new one
+[2026-12-26 04:42:02.047043 +00:00] INFO [libs/hbb_common/src/config.rs:1225] Generated id 420860463
+[2026-12-26 04:42:02.048681 +00:00] WARN [src/common.rs:2841] Failed to bind IPv6 socket: No route to host (os error 65)
+[2026-12-26 04:42:02.051728 +00:00] INFO [src/lan.rs:31] lan discovery listener started
+[2026-12-26 04:42:02.054454 +00:00] INFO [src/rendezvous_mediator.rs:696] start rendezvous mediator of relay.altairremote.com
+[2026-12-26 04:42:02.069511 +00:00] INFO [src/common.rs:748] Testing nat ...
+[2026-12-26 04:42:02.073233 +00:00] INFO [libs/scrap/src/common/codec.rs:1027] cpu num: 3, cpu loadavg: 93.46875, available memory: 2G, codec thread: 1
+[2026-12-26 04:42:02.077299 +00:00] INFO [src/rendezvous_mediator.rs:417] start udp: relay.altairremote.com:21116
+[2026-12-26 04:42:02.102273 +00:00] DEBUG [src/server.rs:876] #tries of ipc service connection: 3
+[2026-12-26 04:42:02.106635 +00:00] ERROR [src/common.rs:2893] Failed to get public IPv6 address: Failed to resolve STUN ipv6 server address: stun.l.google.com:19302
+[2026-12-26 04:42:02.352941 +00:00] DEBUG [libs/hbb_common/src/udp.rs:68] Receive buf size of udp 0.0.0.0:0: Ok(786896)
+[2026-12-26 04:42:02.369405 +00:00] INFO [src/rendezvous_mediator.rs:1352] register_pk of relay due to key not confirmed
+[2026-12-26 04:42:02.376130 +00:00] INFO [libs/hbb_common/src/config.rs:1286] Generated new keypair for id: 
+[2026-12-26 04:42:02.407263 +00:00] INFO [src/server.rs:978] #1 try: failed to connect to ipc_service
+[2026-12-26 04:42:02.582454 +00:00] DEBUG [libs/hbb_common/src/config.rs:1138] Update rendezvous_server in config to relay.altairremote.com:21116
+[2026-12-26 04:42:02.582558 +00:00] DEBUG [libs/hbb_common/src/config.rs:1139] {"relay.altairremote.com:21116": 215066}
+[2026-12-26 04:42:02.583235 +00:00] DEBUG [src/common.rs:776] Got nat response from relay.altairremote.com:21116: port=39022
+[2026-12-26 04:42:02.587869 +00:00] DEBUG [src/rendezvous_mediator.rs:463] Latency of relay.altairremote.com:21116: 215.066ms
+[2026-12-26 04:42:02.587980 +00:00] INFO [src/rendezvous_mediator.rs:1334] UUID_MISMATCH received from relay.altairremote.com:21116
+[2026-12-26 04:42:02.590153 +00:00] INFO [libs/hbb_common/src/config.rs:1457] id updated from 420860463 to 1981123183
+[2026-12-26 04:42:02.592695 +00:00] DEBUG [src/server.rs:799] Start an ipc server for listening to url schemes
+[2026-12-26 04:42:02.593722 +00:00] INFO [src/ipc.rs:776] Started ipc_url server at path: /tmp/Altair-501/ipc_url
+[2026-12-26 04:42:02.656796 +00:00] INFO [libs/scrap/src/common/codec.rs:1140] av1 time: key: 136.088584ms, non-key: 31.412814ms, consume: 552.696958ms
+[2026-12-26 04:42:02.993590 +00:00] DEBUG [src/common.rs:776] Got nat response from relay.altairremote.com:21115: port=39022
+[2026-12-26 04:42:02.997966 +00:00] INFO [src/common.rs:795] Tested nat type: ASYMMETRIC in 928.176833ms
+[2026-12-26 04:42:03.009384 +00:00] INFO [src/server.rs:978] #2 try: failed to connect to ipc_service
+[2026-12-26 04:42:03.740759 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:526] set hwcodec config
+[2026-12-26 04:42:03.740842 +00:00] DEBUG [libs/scrap/src/common/hwcodec.rs:527] HwCodecConfig { signature: 65793, ram_encode: [CodecInfo { name: "hevc_videotoolbox", mc_name: None, format: H265, priority: 0, hwdevice: AV_HWDEVICE_TYPE_NONE }], ram_decode: [CodecInfo { name: "h264", mc_name: None, format: H264, priority: 0, hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 0, hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX }, CodecInfo { name: "h264", mc_name: None, format: H264, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }] }
+[2026-12-26 04:42:03.911472 +00:00] INFO [src/server.rs:978] #3 try: failed to connect to ipc_service
+[2026-12-26 04:42:03.911650 +00:00] WARN [src/server.rs:986] skipped config sync
+[2026-12-26 04:42:04.088164 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:745] Check hwcodec config, exit with: exit status: 0
+[2026-12-26 04:42:02.318054 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/common.rs:118] Successfully set up parent death signal
+[2026-12-26 04:42:02.767754 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:309] Testing encoder: hevc_videotoolbox
+[2026-12-26 04:42:02.841226 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:319] Encoder hevc_videotoolbox created successfully
+[2026-12-26 04:42:02.948588 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:337] Encoder hevc_videotoolbox test passed on attempt 1
+[2026-12-26 04:42:02.966050 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:231] VideoToolbox decode support - H264: true, H265: true
+[2026-12-26 04:42:02.966301 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:268] Testing decoder: h264 (hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX)
+[2026-12-26 04:42:02.975559 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:281] Decoder h264 created successfully
+[2026-12-26 04:42:03.636017 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:298] Decoder h264 test passed
+[2026-12-26 04:42:03.642732 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:268] Testing decoder: hevc (hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX)
+[2026-12-26 04:42:03.644717 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:281] Decoder hevc created successfully
+[2026-12-26 04:42:03.726017 +00:00] DEBUG [/Users/runner/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:298] Decoder hevc test passed
+[2026-12-26 04:42:03.738077 +00:00] DEBUG [libs/scrap/src/common/hwcodec.rs:716] HwCodecConfig { signature: 65793, ram_encode: [CodecInfo { name: "hevc_videotoolbox", mc_name: None, format: H265, priority: 0, hwdevice: AV_HWDEVICE_TYPE_NONE }], ram_decode: [CodecInfo { name: "h264", mc_name: None, format: H264, priority: 0, hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 0, hwdevice: AV_HWDEVICE_TYPE_VIDEOTOOLBOX }, CodecInfo { name: "h264", mc_name: None, format: H264, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }] }
+[2026-12-26 04:42:03.741817 +00:00] INFO [src/ipc.rs:2386] send ok

@@ -1,0 +1,15 @@
+com.carriez.Altair
+ContextStoreAgent.plist
+diagnostics_agent.plist
+loginwindow.plist
+mbuseragent.plist
+no_backup
+--
+/Users/runner/Library/Preferences/com.carriez.Altair:
+Altair_hwcodec.toml
+Altair_local.toml
+Altair.toml
+Altair2.toml
+
+/Users/runner/Library/Preferences/no_backup:
+commcenter_runtime_storage.plist
