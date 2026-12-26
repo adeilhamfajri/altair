@@ -232,6 +232,17 @@ def build(src):
         "Codesign app and create signed dmg", "Rename rustdesk", "Upload signed macOS DMG", "Publish DMG package"])
     mac["needs"], mac["if"] = ["bridge"], "inputs.macos"
     mac["name"] = "macos ${{ matrix.job.arch }}"
+    # Homebrew has no ready-made llvm for Intel Macs any more and would compile it for hours.
+    # Xcode brings the one part that is needed, libclang.
+    s = step(mac, "Install build runtime")
+    s["run"] = sub(s["run"], "brew install llvm create-dmg\n",
+        'if [ "${{ matrix.job.arch }}" = "x86_64" ]; then\n'
+        '  export HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1\n'
+        '  lib="$(xcode-select -p)/Toolchains/XcodeDefault.xctoolchain/usr/lib"\n'
+        '  test -f "$lib/libclang.dylib"\n'
+        '  echo "LIBCLANG_PATH=$lib" >> "$GITHUB_ENV"\n'
+        '  brew install create-dmg\n'
+        'else\n  brew install llvm create-dmg\nfi\n')
     s = step(mac, "create unsigned dmg")
     r = sub(s["run"], "RustDesk.app", f"{APP}.app", 3)
     s["run"] = sub(r, " rustdesk-${{", f" {APP}-${{{{").replace("}}-${{ matrix.job.arch }}.dmg", "}}-macos-${{ matrix.job.arch }}.dmg")

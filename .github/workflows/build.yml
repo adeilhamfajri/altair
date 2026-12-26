@@ -902,7 +902,15 @@ jobs:
         "$PY" -X utf8 .altair/scripts/apply.py --src . $ALLOW
     - name: Install build runtime
       run: |
-        brew install llvm create-dmg
+        if [ "${{ matrix.job.arch }}" = "x86_64" ]; then
+          export HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
+          lib="$(xcode-select -p)/Toolchains/XcodeDefault.xctoolchain/usr/lib"
+          test -f "$lib/libclang.dylib"
+          echo "LIBCLANG_PATH=$lib" >> "$GITHUB_ENV"
+          brew install create-dmg
+        else
+          brew install llvm create-dmg
+        fi
         # pkg-config is handled in a separate step, because it may be already installed by `macos-latest`(14.7.1) runner
         if command -v pkg-config &>/dev/null; then
             echo "pkg-config is already installed"
