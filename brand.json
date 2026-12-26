@@ -5,8 +5,10 @@
   "year": "2026",
   "website": "https://altairremote.com",
   "privacy_url": "https://altairremote.com/privacy",
+  "support_email": "support@altairremote.com",
   "domain": "altairremote.com",
   "rendezvous_server": "relay.altairremote.com",
   "public_key": "sqh0YbhQQD1ZCDs2DLDuJStIuMm8wK0r9DukjCZuMAc=",
-  "android_application_id": "com.altairremote.app"
+  "android_application_id": "com.altairremote.app",
+  "desktop_id": "com.altairremote.altair"
 }

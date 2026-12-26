@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 B = json.loads((ROOT / "brand.json").read_text())
 U = json.loads((ROOT / "upstream.json").read_text())["rustdesk"]
 APP = B["app_name"]
+SLUG = APP.lower()
 
 
 class Dumper(yaml.SafeDumper):
@@ -91,7 +92,7 @@ def build(src):
 
     bridge = adapt(br["jobs"]["generate_bridge"], co, [])
     m = bridge["strategy"]["matrix"]["job"]
-    bridge["strategy"]["matrix"]["job"] = [x for x in m if x["artifact-name"] == "bridge-artifact"]
+    bridge["strategy"]["matrix"]["job"] = [x for x in m if x["artifact-name"] in ("bridge-artifact", "bridge-artifact-flutter-3.44")]
 
     t = copy.deepcopy(top["jobs"]["build-RustDeskTempTopMostWindow"])
     t.pop("strategy", None)
@@ -197,6 +198,53 @@ def build(src):
                {"name": "Upload", "uses": up, "with": {"name": f"{APP}-play-bundle", "path": "out/*.aab", "if-no-files-found": "error"}},
                {"name": "Remove the upload key", "if": "always()", "shell": "bash", "run": 'rm -rf "$RUNNER_TEMP/key" flutter/android/key.properties\n'}]}
 
+    li = adapt(jobs["build-rustdesk-linux"], co, [
+        "Publish debian/rpm package", "Upload deb", "Patch archlinux PKGBUILD", "Build archlinux package",
+        "Check the archlinux package carries libdrmtap", "Publish archlinux package"])
+    li["needs"], li["if"] = ["bridge"], "inputs.linux"
+    li["name"] = "linux ${{ matrix.job.arch }}"
+    li["strategy"]["matrix"]["job"] = [x for x in li["strategy"]["matrix"]["job"] if x["arch"] == "x86_64"]
+    s = step(li, "Build rustdesk")
+    # apply.py names the packages and their folders after the app.
+    r = sub(s["with"]["run"], "in rustdesk*??.deb", f"in {SLUG}*??.deb")
+    r = sub(r, "in rustdesk*??.rpm", f"in {SLUG}*??.rpm", 2)
+    r = sub(r, 'grep -qx /usr/lib/rustdesk/', f'grep -qx /usr/lib/{SLUG}/')
+    s["with"]["run"] = sub(r, "python3 ./build.py --flutter --skip-cargo\n", "python3 ./build.py --flutter --skip-cargo || exit 1\n")
+    s = step(li, "Check the deb carries libdrmtap")
+    r = sub(s["run"], "debs=(rustdesk-", f"debs=({SLUG}-")
+    s["run"] = r.replace("usr/lib/rustdesk", f"usr/lib/{SLUG}").replace("usr/share/rustdesk", f"usr/share/{SLUG}")
+    li["steps"] += [
+        {"name": "Name the packages", "shell": "bash", "run":
+            "set -euo pipefail\nmkdir out\n"
+            f"cp {SLUG}-*-x86_64.deb out/{APP}-${{{{ env.VERSION }}}}-linux-x86_64.deb\n"
+            f"cp $(ls {SLUG}-*.rpm | grep -v suse) out/{APP}-${{{{ env.VERSION }}}}-linux-x86_64.rpm\n"
+            f"cp {SLUG}-*-suse.rpm out/{APP}-${{{{ env.VERSION }}}}-linux-x86_64-suse.rpm\n"
+            "ls -l out; dpkg-deb -I out/*.deb\n"},
+        {"name": "Upload", "uses": up, "with": {"name": f"{APP}-linux-x86_64", "path": "out/*", "if-no-files-found": "error"}}]
+
+    mac = adapt(jobs["build-for-macOS"], co, [
+        "Import the codesign cert", "Check sign and import sign key", "Import notarize key", "Install rcodesign tool",
+        "Run the Dart tests", "Test verified updates", "Run the Rust tests", "Upload unsigned macOS app",
+        "Codesign app and create signed dmg", "Rename rustdesk", "Upload signed macOS DMG", "Publish DMG package"])
+    mac["needs"], mac["if"] = ["bridge"], "inputs.macos"
+    mac["name"] = "macos ${{ matrix.job.arch }}"
+    s = step(mac, "create unsigned dmg")
+    r = sub(s["run"], "RustDesk.app", f"{APP}.app", 3)
+    s["run"] = sub(r, " rustdesk-${{", f" {APP}-${{{{").replace("}}-${{ matrix.job.arch }}.dmg", "}}-macos-${{ matrix.job.arch }}.dmg")
+    # build.py adds a program after Xcode has sealed the app. macOS calls an app with a broken seal "damaged"
+    # and offers no way around that, so seal it again. There is no Apple certificate yet, hence "-".
+    app = f"flutter/build/macos/Build/Products/Release/{APP}.app"
+    mac["steps"].insert(mac["steps"].index(s), {"name": "Seal the app again", "shell": "bash", "run":
+        "set -euo pipefail\n"
+        f'app="{app}"\n'
+        'codesign --force --deep --sign - "$app"\n'
+        'codesign --force --sign - --entitlements flutter/macos/Runner/Release.entitlements "$app"\n'
+        'codesign --verify --deep --strict --verbose=2 "$app"\n'
+        'codesign -d --entitlements - "$app" | grep -c audio-input\n'
+        f'v=$("$app/Contents/MacOS/{APP}" --version | tail -1); echo "version $v"; [ "$v" = "$VERSION" ]\n'
+        'defaults read "$PWD/$app/Contents/Info" CFBundleIdentifier\n'})
+    mac["steps"].append({"name": "Upload", "uses": up, "with": {"name": f"{APP}-macos-${{{{ matrix.job.arch }}}}", "path": f"{APP}-*.dmg", "if-no-files-found": "error"}})
+
     source = adapt({"runs-on": "ubuntu-24.04", "steps": [{"name": "Checkout source code", "uses": co}]}, co, [])
     source["steps"] += [
         {"name": "Pack the source that belongs to this build", "run":
@@ -213,13 +261,13 @@ def build(src):
     return {
         "name": f"Build {APP}",
         "on": {"workflow_dispatch": {"inputs": {
-            "windows": flag("Windows x64 installer", True), "android": flag("Android APK", False),
+            "windows": flag("Windows x64 installer", True), "linux": flag("Linux packages", False), "macos": flag("Mac apps", False), "android": flag("Android APK", False),
             "play": flag("Android bundle for Google Play", False),
             "allow-missing-key": flag("Test build without a relay key", False)}}},
         "permissions": {"contents": "read"},
-        "concurrency": {"group": "build-${{ github.ref }}-w${{ inputs.windows }}-a${{ inputs.android }}-p${{ inputs.play }}", "cancel-in-progress": True},
+        "concurrency": {"group": "build-${{ github.ref }}-w${{ inputs.windows }}-l${{ inputs.linux }}-m${{ inputs.macos }}-a${{ inputs.android }}-p${{ inputs.play }}", "cancel-in-progress": True},
         "env": env,
-        "jobs": {"bridge": bridge, "topmost-window": topjob, "windows": win, "android": an, "play": play, "source": source},
+        "jobs": {"bridge": bridge, "topmost-window": topjob, "windows": win, "linux": li, "macos": mac, "android": an, "play": play, "source": source},
     }
 
 

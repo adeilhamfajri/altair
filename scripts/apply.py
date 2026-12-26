@@ -22,6 +22,7 @@ COPY_NEW = f"Copyright © {B['year']} {B['company']}. Based on RustDesk, copyrig
 HBB = "libs/hbb_common/src/"
 FL = "flutter/lib/"
 AND = "flutter/android/app/"
+MAC = "flutter/macos/"
 KT = AND + "src/main/kotlin/com/carriez/flutter_hbb/"
 
 # (file, old text, new text, exact number of occurrences)
@@ -98,6 +99,27 @@ EDITS = [
     ("flutter/windows/runner/Runner.rc", '"OriginalFilename", "rustdesk.exe"', f'"OriginalFilename", "{APP}.exe"', 1),
     ("flutter/windows/runner/Runner.rc", '"ProductName", "RustDesk"', f'"ProductName", "{APP}"', 1),
     ("flutter/windows/runner/main.cpp", 'L"RustDesk"', f'L"{APP}"', 1),
+    # --- Linux. The program, its service and its files are called altair, so it can sit next to RustDesk.
+    ("flutter/linux/CMakeLists.txt", 'set(BINARY_NAME "rustdesk")', f'set(BINARY_NAME "{SLUG}")', 1),
+    ("flutter/linux/CMakeLists.txt", 'set(APPLICATION_ID "com.carriez.flutter_hbb")', f'set(APPLICATION_ID "{B["desktop_id"]}")', 1),
+    ("flutter/linux/my_application.cc", 'load_icon(theme, "rustdesk"', f'load_icon(theme, "{SLUG}"', 1),
+    ("flutter/linux/my_application.cc", 'set_title(header_bar, "rustdesk")', f'set_title(header_bar, "{APP}")', 1),
+    ("flutter/linux/my_application.cc", 'set_title(window, "rustdesk")', f'set_title(window, "{APP}")', 1),
+    ("src/server/dbus.rs", '"org.rustdesk.rustdesk"', f'"{B["desktop_id"]}"', 1),
+    ("libs/scrap/src/common/drmtap_dl.rs", '"/usr/lib/rustdesk/libdrmtap.so.0"', f'"/usr/lib/{SLUG}/libdrmtap.so.0"', 1),
+    ("build.py", "tmpdeb/usr/lib/rustdesk", f"tmpdeb/usr/lib/{SLUG}", 3),
+    ("build.py", "b'/usr/lib/rustdesk/libdrmtap.so.0'", f"b'/usr/lib/{SLUG}/libdrmtap.so.0'", 1),
+    # --- macOS. Labels of the background service follow from the app name at run time (macos.rs).
+    (MAC + "Runner/Configs/AppInfo.xcconfig", "PRODUCT_NAME = RustDesk", f"PRODUCT_NAME = {APP}", 1),
+    (MAC + "Runner/Configs/AppInfo.xcconfig", "PRODUCT_BUNDLE_IDENTIFIER = com.carriez.flutterHbb", f"PRODUCT_BUNDLE_IDENTIFIER = {B['desktop_id']}", 1),
+    (MAC + "Runner/Configs/AppInfo.xcconfig", COPY_OLD, COPY_NEW, 1),
+    (MAC + "Runner/Info.plist", "<string>com.carriez.rustdesk</string>", f"<string>{B['desktop_id']}</string>", 1),
+    (MAC + "Runner/Info.plist", "<string>rustdesk</string>", f"<string>{SLUG}</string>", 1),
+    (MAC + "Runner/Base.lproj/MainMenu.xib", 'customModule="RustDesk"', f'customModule="{APP}"', 2),
+    (MAC + "Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme", '"RustDesk.app"', f'"{APP}.app"', 4),
+    (MAC + "Runner.xcodeproj/project.pbxproj", "RustDesk.app", f"{APP}.app", 4),
+    (MAC + "Runner.xcodeproj/project.pbxproj", "PRODUCT_BUNDLE_IDENTIFIER = com.carriez.rustdesk;", f"PRODUCT_BUNDLE_IDENTIFIER = {B['desktop_id']};", 3),
+    ("build.py", "Release/RustDesk.app/Contents/MacOS/'", f"Release/{APP}.app/Contents/MacOS/'", 1),
     # --- Android. The Kotlin package and the JNI library keep their names: native code binds to them.
     (AND + "build.gradle", 'applicationId "com.carriez.flutter_hbb"', f'applicationId "{B["android_application_id"]}"', 1),
     (AND + "src/main/AndroidManifest.xml", 'android:label="RustDesk"', f'android:label="{APP}"', 1),
@@ -118,6 +140,22 @@ PRINT_ANCHOR = '        ("Install {} Printer", '
 EDITS.append((FL + "desktop/pages/install_page.dart", "label: 'Install {$appName} Printer'", f"label: '{PRINT_LABEL}'", 1))
 for lang, text in json.loads((ROOT / "scripts/printing_label.json").read_text(encoding="utf-8")).items():
     EDITS.append((f"src/lang/{lang}.rs", PRINT_ANCHOR, f'        ("{PRINT_LABEL}", "{text}"),\n{PRINT_ANCHOR}', 1))
+
+# Linux packaging: here every "rustdesk" is a name of ours. The files get our name too.
+RENAME = ["res/rustdesk.service", "res/rustdesk.desktop", "res/rustdesk-link.desktop"]
+PACKAGING = RENAME + ["res/DEBIAN/postinst", "res/DEBIAN/postrm", "res/DEBIAN/preinst", "res/DEBIAN/prerm",
+                      "res/rpm-flutter.spec", "res/rpm-flutter-suse.spec"]
+
+
+def ours(t):
+    for old, new in (("info@rustdesk.com", B["support_email"]), ("https://rustdesk.com", SITE), ("GPL-3.0", "AGPL-3.0"),
+                     ("The best open-source remote desktop client software, written in Rust.", f"{B['description']}, based on RUSTDESK."),
+                     ("A remote control software.", f"{B['description']}, based on RUSTDESK."),
+                     ("Maintainer: rustdesk", f"Maintainer: {B['company']}"), ("Vendor:     rustdesk", f"Vendor:     {B['company']}"),
+                     ("rustdesk", SLUG), ("RustDesk", APP), ("RUSTDESK", "RustDesk")):
+        t = t.replace(old, new)
+    return t
+
 
 # After the edits, none of these may remain outside comments and tests.
 FORBIDDEN = [r"rs-[a-z]+\.rustdesk\.com", r"(api|admin)\.rustdesk\.com", re.escape(OLD_KEY)]
@@ -166,6 +204,19 @@ def main():
             problems.append(f"{f}: expected {n}x, found {found}x: {old[:80]}")
             continue
         texts[f] = texts[f].replace(old, new.replace("@KEY@", B["public_key"]))
+    for f in PACKAGING:
+        t = (a.src / f).read_text(encoding="utf-8") if (a.src / f).exists() else ""
+        if "rustdesk" not in t:
+            problems.append(f"{f}: no longer names rustdesk")
+        texts[f] = ours(t)
+    # In build.py only the two functions that write the .deb.
+    for start, end in (("def generate_control_file(", "def ffi_bindgen_function_refactor("), ("def build_flutter_deb(", "DRMTAP_DLOPEN_MARKER = ")):
+        t = texts["build.py"] or ""
+        if t.count(start) != 1 or t.count(end) != 1 or t.index(start) > t.index(end):
+            problems.append(f"build.py: cannot find {start}")
+            continue
+        i, j = t.index(start), t.index(end)
+        texts["build.py"] = t[:i] + ours(t[i:j]) + t[j:]
     overlay = [p for p in (ROOT / "overlay").rglob("*") if p.is_file()]
     for p in overlay:
         rel = p.relative_to(ROOT / "overlay")
@@ -176,6 +227,8 @@ def main():
 
     for f, t in texts.items():
         (a.src / f).write_bytes((t.replace("\n", "\r\n") if f in crlf else t).encode("utf-8"))
+    for f in RENAME:
+        (a.src / f).rename(a.src / f.replace("rustdesk", SLUG))
     for p in overlay:
         dst = a.src / p.relative_to(ROOT / "overlay")
         dst.parent.mkdir(parents=True, exist_ok=True)
