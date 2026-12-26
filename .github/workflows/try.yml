@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           set -x; mkdir out
-          gh run download "$(cat run_id)" -n "Altair-macos-${{ matrix.arch }}" -D dl; ls -l dl
+          gh run download "$(cat run_mac)" -n "Altair-macos-${{ matrix.arch }}" -D dl; ls -l dl
           hdiutil attach dl/*.dmg -mountpoint /tmp/m -nobrowse; ls -la /tmp/m
           cp -R /tmp/m/Altair.app /Applications/; hdiutil detach /tmp/m
           {
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          set -x; gh run download "$(cat run_id)" -n Altair-linux-x86_64 -D dl; ls -l dl; mkdir b
+          set -x; gh run download "$(cat run_linux)" -n Altair-linux-x86_64 -D dl; ls -l dl; mkdir b
           for t in "fedora:42 x86_64.rpm dnf -y install" "opensuse/tumbleweed x86_64-suse.rpm zypper -n --no-gpg-checks install"; do set -- $t; img=$1; f=$2; shift 2
             docker run --rm -v "$PWD/dl:/dl" $img bash -c "$* /dl/Altair-1.5.5-linux-$f; ls -l /usr/bin/altair /usr/share/applications/altair*; ldd /usr/share/altair/lib/librustdesk.so /usr/share/altair/altair | grep 'not found'; /usr/bin/altair --version; echo rc \$?" > "b/$f.txt" 2>&1 || true; tail -15 "b/$f.txt"; done
           split -b 90m dl/*.deb b/deb.; cd b && git init -q -b bench-linux && git add -A && git -c user.name=b -c user.email=b@users.noreply.github.com commit -qm t && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO" bench-linux
