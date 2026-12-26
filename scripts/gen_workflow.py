@@ -204,11 +204,15 @@ def build(src):
     li["needs"], li["if"] = ["bridge"], "inputs.linux"
     li["name"] = "linux ${{ matrix.job.arch }}"
     li["strategy"]["matrix"]["job"] = [x for x in li["strategy"]["matrix"]["job"] if x["arch"] == "x86_64"]
+    j = li["strategy"]["matrix"]["job"][0]
+    li["runs-on"] = j.pop(True)       # upstream's key is a bare `on`, which YAML reads as true
     s = step(li, "Build rustdesk")
     # apply.py names the packages and their folders after the app.
     r = sub(s["with"]["run"], "in rustdesk*??.deb", f"in {SLUG}*??.deb")
     r = sub(r, "in rustdesk*??.rpm", f"in {SLUG}*??.rpm", 2)
     r = sub(r, 'grep -qx /usr/lib/rustdesk/', f'grep -qx /usr/lib/{SLUG}/')
+    s["with"]["githubToken"] = "${{ github.token }}"
+    r = sub(r, '"${{ inputs.upload-artifact }}" == "false"', '"tests" == "skipped"')
     s["with"]["run"] = sub(r, "python3 ./build.py --flutter --skip-cargo\n", "python3 ./build.py --flutter --skip-cargo || exit 1\n")
     s = step(li, "Check the deb carries libdrmtap")
     r = sub(s["run"], "debs=(rustdesk-", f"debs=({SLUG}-")
