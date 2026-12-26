@@ -2,8 +2,8 @@ name: Publish release
 on:
   workflow_dispatch:
     inputs:
-      run_id: { description: Finished "Build Altair" run to publish, required: true }
-      tag: { description: "Tag, for example v1.5.5", required: true }
+      run_id: { description: Finished "Build Altair" run to publish, required: true, default: "51894065888" }
+      tag: { description: "Tag", required: true, default: v1.5.5-3 }
 permissions: { contents: write, actions: read }
 jobs:
   release:
