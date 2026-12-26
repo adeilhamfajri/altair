@@ -34,6 +34,9 @@ EDITS = [
     ("src/common.rs", '    "https://admin.rustdesk.com".to_owned()', f'    "https://admin.{DOMAIN}".to_owned()', 1),
     ("src/common.rs", 'host == "rustdesk.com" || host.ends_with(".rustdesk.com")',
      f'host == "{DOMAIN}" || host.ends_with(".{DOMAIN}")', 1),
+    # The account is for our own server only. The relay neither needs its token nor has the key exchange
+    # that RustDesk insists on before sending one, so a signed-in app could not connect to anything.
+    ("src/ui_session_interface.rs", '    let token = LocalConfig::get_option("access_token");', "    let token = String::new();", 1),
     ("src/auth_2fa.rs", 'const ISSUER: &str = "RustDesk";', f'const ISSUER: &str = "{APP}";', 1),
     ("src/server/uinput.rs", '"RustDesk UInput Keyboard"', f'"{APP} UInput Keyboard"', 1),
     ("src/whiteboard/windows.rs", '"RustDesk whiteboard"', f'"{APP} whiteboard"', 1),
@@ -71,6 +74,14 @@ EDITS = [
                 leading: Icon(Icons.info_outline)),
             SettingsTile(
                 title: Text(translate("Build Date")),""", 1),
+    # Posters for free use, over everything else in the session windows (overlay/.../altair_ads.dart).
+    (FL + "main.dart", """        child = _keepScaleBuilder(context, child);
+        child = botToastBuilder(context, child);
+        return child;""", """        child = _keepScaleBuilder(context, child);
+        child = botToastBuilder(context, child);
+        return altairAds(child);""", 1),
+    (FL + "main.dart", "import 'package:flutter_hbb/common/widgets/overlay.dart';",
+     "import 'package:flutter_hbb/common/widgets/altair_ads.dart';\nimport 'package:flutter_hbb/common/widgets/overlay.dart';", 1),
     # --- Windows executable details
     ("Cargo.toml", f'LegalCopyright = "{COPY_OLD}"', f'LegalCopyright = "{COPY_NEW}"', 1),
     ("Cargo.toml", 'ProductName = "RustDesk"', f'ProductName = "{APP}"', 1),
@@ -159,7 +170,7 @@ def main():
     for p in overlay:
         rel = p.relative_to(ROOT / "overlay")
         if not (a.src / rel).exists() and rel.name not in NEW_FILES:
-            problems.append(f"{rel}: icon path no longer exists upstream")
+            problems.append(f"{rel}: path no longer exists upstream")
     if problems:
         sys.exit("Rebrand does not match this upstream version:\n  - " + "\n  - ".join(problems))
 
@@ -182,9 +193,9 @@ def main():
                     left.append(f"{p.relative_to(a.src)}:{i}: {line.strip()[:110]}")
     if left:
         sys.exit("Upstream servers are still referenced:\n  - " + "\n  - ".join(left))
-    print(f"OK: {len(EDITS)} edits in {len(texts)} files, {len(overlay)} icons -> {APP}")
+    print(f"OK: {len(EDITS)} edits in {len(texts)} files, {len(overlay)} added or replaced files -> {APP}")
 
 
-NEW_FILES = {"logo.png", "logo_light.png", "logo_dark.png"}
+NEW_FILES = {"logo.png", "logo_light.png", "logo_dark.png", "altair_ads.dart"}
 if __name__ == "__main__":
     main()
