@@ -152,7 +152,8 @@ def ours(t):
                      ("The best open-source remote desktop client software, written in Rust.", f"{B['description']}, based on RUSTDESK."),
                      ("A remote control software.", f"{B['description']}, based on RUSTDESK."),
                      ("Maintainer: rustdesk", f"Maintainer: {B['company']}"), ("Vendor:     rustdesk", f"Vendor:     {B['company']}"),
-                     ("rustdesk", SLUG), ("RustDesk", APP), ("RUSTDESK", "RustDesk")):
+                     ("librustdesk", "LIBRARY"),       # the library inside the program keeps its name
+                     ("rustdesk", SLUG), ("RustDesk", APP), ("RUSTDESK", "RustDesk"), ("LIBRARY", "librustdesk")):
         t = t.replace(old, new)
     return t
 
@@ -209,8 +210,8 @@ def main():
         if "rustdesk" not in t:
             problems.append(f"{f}: no longer names rustdesk")
         texts[f] = ours(t)
-    # In build.py only the two functions that write the .deb.
-    for start, end in (("def generate_control_file(", "def ffi_bindgen_function_refactor("), ("def build_flutter_deb(", "DRMTAP_DLOPEN_MARKER = ")):
+    # In build.py only the parts that write and check the .deb.
+    for start, end in (("def generate_control_file(", "def ffi_bindgen_function_refactor("), ("def build_flutter_deb(", "def build_deb_from_folder(")):
         t = texts["build.py"] or ""
         if t.count(start) != 1 or t.count(end) != 1 or t.index(start) > t.index(end):
             problems.append(f"build.py: cannot find {start}")
