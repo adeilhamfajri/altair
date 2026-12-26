@@ -1,0 +1,145 @@
++ codesign --verify --deep --strict --verbose=2 /Applications/Altair.app
+--prepared:/Applications/Altair.app/Contents/MacOS/service
+--validated:/Applications/Altair.app/Contents/MacOS/service
+--prepared:/Applications/Altair.app/Contents/Frameworks/wakelock_plus.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/wakelock_plus.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/uni_links_desktop.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/uni_links_desktop.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/FlutterMacOS.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/FlutterMacOS.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftAppKit.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftAppKit.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreImage.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreImage.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftObjectiveC.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftObjectiveC.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/desktop_drop.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/desktop_drop.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftXPC.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftXPC.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCore.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCore.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreGraphics.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreGraphics.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/flutter_custom_cursor.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/flutter_custom_cursor.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftMetal.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftMetal.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreData.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreData.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/video_player_avfoundation.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/video_player_avfoundation.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftDispatch.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftDispatch.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftos.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftos.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreFoundation.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreFoundation.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/sqflite.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/sqflite.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/App.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/App.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftDarwin.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftDarwin.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/texture_rgba_renderer.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/texture_rgba_renderer.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftQuartzCore.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftQuartzCore.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/desktop_multi_window.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/desktop_multi_window.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/device_info_plus.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/device_info_plus.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/path_provider_foundation.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/path_provider_foundation.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftIOKit.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftIOKit.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/FMDB.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/FMDB.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/liblibrustdesk.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/liblibrustdesk.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreAudio.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreAudio.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftAVFoundation.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftAVFoundation.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/package_info_plus.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/package_info_plus.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/window_manager.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/window_manager.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/file_selector_macos.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/file_selector_macos.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftFoundation.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftFoundation.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftCoreMedia.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftCoreMedia.dylib
+--prepared:/Applications/Altair.app/Contents/Frameworks/screen_retriever.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/screen_retriever.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/window_size.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/window_size.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/url_launcher_macos.framework/Versions/Current/.
+--validated:/Applications/Altair.app/Contents/Frameworks/url_launcher_macos.framework/Versions/Current/.
+--prepared:/Applications/Altair.app/Contents/Frameworks/libswiftsimd.dylib
+--validated:/Applications/Altair.app/Contents/Frameworks/libswiftsimd.dylib
+/Applications/Altair.app: valid on disk
+/Applications/Altair.app: satisfies its Designated Requirement
++ codesign -dv /Applications/Altair.app
+Executable=/Applications/Altair.app/Contents/MacOS/Altair
+Identifier=com.altairremote.altair
+Format=app bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=1232 flags=0x2(adhoc) hashes=28+7 location=embedded
+Signature=adhoc
+Info.plist entries=27
+TeamIdentifier=not set
+Sealed Resources version=2 rules=13 files=42
+Internal requirements count=0 size=12
++ lipo -archs /Applications/Altair.app/Contents/MacOS/Altair
+x86_64
++ otool -L /Applications/Altair.app/Contents/MacOS/service
++ grep -vE '/usr/lib|/System'
+/Applications/Altair.app/Contents/MacOS/service:
++ /usr/libexec/PlistBuddy -c Print /Applications/Altair.app/Contents/Info.plist
+Dict {
+    CFBundleName = Altair
+    DTXcode = 2660
+    DTSDKName = macosx26.5
+    NSHumanReadableCopyright = Copyright © 2026 PT Ruang Integrasi Teknologi Indonesia. Based on RustDesk, copyright © Purslane Tech Pte. Ltd. AGPL-3.0.
+    DTSDKBuild = 25F70
+    CFBundleDevelopmentRegion = en
+    CFBundleVersion = 73
+    BuildMachineOSBuild = 25G342
+    NSCameraUsageDescription = Capture video from the camera for the purpose of remote camera viewing.
+    DTPlatformName = macosx
+    CFBundlePackageType = APPL
+    CFBundleIconFile = AppIcon.icns
+    CFBundleSupportedPlatforms = Array {
+        MacOSX
+    }
+    CFBundleShortVersionString = 1.5.5
+    NSMainNibFile = MainMenu
+    NSMicrophoneUsageDescription = Record the sound from microphone for the purpose of the remote desktop.
+    NSPrincipalClass = NSApplication
+    CFBundleInfoDictionaryVersion = 6.0
+    CFBundleExecutable = Altair
+    DTCompiler = com.apple.compilers.llvm.clang.1_0
+    CFBundleURLTypes = Array {
+        Dict {
+            CFBundleTypeRole = Editor
+            CFBundleURLIconFile = 
+            CFBundleURLSchemes = Array {
+                altair
+            }
+            CFBundleURLName = com.altairremote.altair
+        }
+    }
+    CFBundleIdentifier = com.altairremote.altair
+    DTPlatformVersion = 26.5
+    DTXcodeBuild = 17F113
+    LSMinimumSystemVersion = 10.14
+    DTPlatformBuild = 25F70
+    LSUIElement = 1
+}
++ grep -rl RustDesk /Applications/Altair.app/Contents '--include=*.plist' '--include=*.strings'
+/Applications/Altair.app/Contents/Info.plist
++ xattr -w com.apple.quarantine '0081;00000000;Safari;' /Applications/Altair.app
++ spctl -a -vv -t exec /Applications/Altair.app
+/Applications/Altair.app: rejected
++ xattr -dr com.apple.quarantine /Applications/Altair.app
