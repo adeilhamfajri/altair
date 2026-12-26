@@ -1,0 +1,1074 @@
+Unable to find image 'opensuse/tumbleweed:latest' locally
+latest: Pulling from opensuse/tumbleweed
+b9329544e3a5: Pulling fs layer
+b9329544e3a5: Verifying Checksum
+b9329544e3a5: Download complete
+b9329544e3a5: Pull complete
+Digest: sha256:aba9751da1ca666ed4bfa528227bce2b4901fcef466f7b6282717d681a61eb21
+Status: Downloaded newer image for opensuse/tumbleweed:latest
+'/dl/Altair-1.5.5-linux-x86_64-suse.rpm' looks like an RPM file. Will try to use it.
+Retrieving repository 'openSUSE-Tumbleweed-Non-Oss' metadata [....
+Looking for gpg keys in repository openSUSE-Tumbleweed-Non-Oss.
+  gpgkey=http://download.opensuse.org/tumbleweed/repo/non-oss/repodata/repomd.xml.key
+.........done]
+Building repository 'openSUSE-Tumbleweed-Non-Oss' cache [....done]
+Retrieving repository 'Open H.264 Codec (openSUSE Tumbleweed)' metadata [..
+Looking for gpg keys in repository Open H.264 Codec (openSUSE Tumbleweed).
+  gpgkey=http://codecs.opensuse.org/openh264/openSUSE_Tumbleweed/repodata/repomd.xml.key
+......done]
+Building repository 'Open H.264 Codec (openSUSE Tumbleweed)' cache [....done]
+Retrieving repository 'openSUSE-Tumbleweed-Oss' metadata [....
+Looking for gpg keys in repository openSUSE-Tumbleweed-Oss.
+  gpgkey=http://download.opensuse.org/tumbleweed/repo/oss/repodata/repomd.xml.key
+...........done]
+Building repository 'openSUSE-Tumbleweed-Oss' cache [....done]
+Retrieving repository 'openSUSE-Tumbleweed-Update' metadata [...
+Looking for gpg keys in repository openSUSE-Tumbleweed-Update.
+  gpgkey=http://download.opensuse.org/update/tumbleweed/repodata/repomd.xml.key
+......done]
+Building repository 'openSUSE-Tumbleweed-Update' cache [....done]
+Loading repository data...
+Reading installed packages...
+Resolving package dependencies...
+
+The following 247 NEW packages are going to be installed:
+  Mesa Mesa-dri Mesa-libEGL1 Mesa-libGL1 Mesa-vulkan-device-select alsa alsa-ucm-conf alsa-utils altair bubblewrap cups-config dbus-1-common dialog fontconfig gdk-pixbuf-query-loaders gio-branding-openSUSE glib2-tools glycin-loaders gstreamer gstreamer-plugin-pipewire gstreamer-plugins-base gtk3-data gtk3-schema gtk3-tools hicolor-icon-theme hwdata krb5 libFLAC14 libLLVM23 libLerc4 libSPIRV-Tools-2026_5_rc1 libSvtAv1Enc4 libX11-6 libX11-data libX11-xcb1 libXau6 libXcomposite1 libXcursor1 libXdamage1 libXext6 libXfixes3 libXft2 libXi6 libXinerama1 libXrandr2 libXrender1 libXtst6 libXv1 libXxf86vm1 libabsl_raw_logging_internal2608_0_0 libabsl_strings2608_0_0 libabsl_strings_internal2608_0_0 libabsl_throw_delegate2608_0_0 libaom3 libasound2 libass9 libatk-1_0-0 libatk-bridge-2_0-0 libatopology2 libatspi0 libavahi-client3 libavahi-common3 libavcodec62 libavfilter11 libavformat62 libavutil60 libbluetooth3 libbluray4 libbrotlicommon1 libbrotlidec1 libbrotlienc1 libbs2b0 libcairo-gobject2 libcairo2 libcamera-base0_8 libcamera0_8 libcjson1 libcodec2-1_2 libcolord2 libcom_err2 libcups2 libdatrie1 libdav1d7 libdbus-1-3 libdialog15 libdisplay-info3 libdovi3 libdrm2 libdrm_amdgpu1 libdrm_intel1 libdw1 libebur128-1 libedit0 libelf1 libepoxy0 libexpat1 libfdk-aac2 libfftw3-3 libfontconfig1 libfreeaptx0 libfreetype6 libfribidi0 libgbm1 libgdbm6 libgdbm_compat4 libgdk_pixbuf-2_0-0 libgio-2_0-0 libglslang16 libglvnd libglycin-2-0 libgmodule-2_0-0 libgnutls30 libgobject-2_0-0 libgomp1 libgraphene-1_0-0 libgraphite2-3 libgsm1 libgstallocators-1_0-0 libgstapp-1_0-0 libgstaudio-1_0-0 libgstgl-1_0-0 libgstpbutils-1_0-0 libgstreamer-1_0-0 libgstriff-1_0-0 libgsttag-1_0-0 libgstvideo-1_0-0 libgtk-3-0 libgudev-1_0-0 libharfbuzz0 libheif1 libhogweed7 libhwy1 libjbig2 libjpeg8 libjxl0_13 libkeyutils1 libkmod2 liblc3-1 liblcms2-2 libldac2 libleancrypto1 liblilv-0-0 libmp3lame0 libmpg123-0 libmysofa1 libnettle9 liboapv11 libogg0 libopencore-amrnb0 libopencore-amrwb0 libopenh264-8 libopenjp2-7 libopenmpt0 libopus0 liborc-0_4-0 libpango-1_0-0 libpci3 libpciaccess0 libpgm-5_3-0 libpipewire-0_3-0 libpixman-1-0 libpkgconf7 libplacebo387 libpng16-16 libpulse0 librav1e0_8 librist4 librsvg-2-2 librubberband3 libsamplerate0 libsbc1 libseccomp2 libserd-0-0 libshaderc_shared1 libsharpyuv0 libsndfile1 libsodium26 libsord-0-0 libsoxr0 libspandsp4 libspeex1 libsratom-0-0 libsrt1_5 libssh-config libssh4 libswresample6 libswscale9 libthai-data libthai0 libtheoradec2 libtheoraenc2 libtiff6 libtwolame0 libudfread3 libunibreak6 libunwind8 libva-drm2 libva-x11-2 libva2 libvdpau1 libverto1 libvidstab1_2 libvmaf3 libvo-amrwbenc0 libvorbis0 libvorbisenc2 libvorbisfile3 libvpl2 libvpx12 libvulkan1 libvulkan_lvp libwayland-client0 libwayland-cursor0 libwayland-egl1 libwebp7 libwebpmux3 libwebrtc-audio-processing-2-1 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-render0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb1 libxkbcommon0 libxshmfence1 libxvidcore4 libyaml-0-2 libyuv0 libzimg2 libzix-0-0 libzmq5 libzvbi0 pciutils perl perl-base pipewire-modules-0_3 pipewire-spa-plugins-0_2 pkgconf pkgconf-m4 pkgconf-pkg-config shared-mime-info system-user-lp tree xkeyboard-config
+
+247 new packages to install.
+
+Package download size:   168.1 MiB
+
+Package install size change:
+              |     577.2 MiB  required by packages that will be installed
+   577.2 MiB  |  -      0 B    released by packages that will be removed
+
+Backend:  classic_rpmtrans
+Continue? [y/n/v/...? shows all options] (y): y
+Preloading Packages [.
+Preloading: libX11-6-1.8.14-2.1.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+Preloading: libabsl_strings2608_0_0-20260817.0-1.2.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+.
+Preloading: libabsl_strings2608_0_0-20260817.0-1.2.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+.
+Preloading: libjxl0_13-0.13.0-1.1.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+.
+Preloading: libjxl0_13-0.13.0-1.1.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+.
+Preloading: libabsl_strings2608_0_0-20260817.0-1.2.x86_64.rpm [Error: "The requested URL returned error: 404", trying next mirror.]
+.
+Preloading: libabsl_strings2608_0_0-20260817.0-1.2.x86_64.rpm [done]
+.
+Preloading: libheif1-1.23.7-2.1.x86_64.rpm [done]
+.
+Preloading: libcamera-base0_8-0.8.0-1.1.x86_64.rpm [done]
+.
+Preloading: perl-5.44.0-1.3.x86_64.rpm [done]
+.
+Preloading: libjxl0_13-0.13.0-1.1.x86_64.rpm [done]
+.
+Preloading: libspandsp4-3.1.2-1.1.x86_64.rpm [done]
+.
+Preloading: libgnutls30-3.8.13-5.2.x86_64.rpm [done]
+.
+Preloading: libvorbisfile3-1.3.7-6.1.x86_64.rpm [done]
+.
+Preloading: libvorbisenc2-1.3.7-6.1.x86_64.rpm [done]
+.
+Preloading: pkgconf-pkg-config-2.5.1-2.1.x86_64.rpm [done]
+.
+Preloading: libwebpmux3-1.6.0-2.4.x86_64.rpm [done]
+.
+Preloading: libssh4-0.11.5-3.2.x86_64.rpm [done]
+.
+Preloading: libgstreamer-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libsratom-0-0-0.6.22-2.1.x86_64.rpm [done]
+.
+Preloading: libxcb-dri3-0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libX11-6-1.8.14-2.1.x86_64.rpm [done]
+.
+Preloading: libcolord2-1.4.8-3.2.x86_64.rpm [done]
+.
+Preloading: gdk-pixbuf-query-loaders-2.44.8-1.2.x86_64.rpm [done]
+.
+Preloading: Mesa-vulkan-device-select-26.2.8-1.3.x86_64.rpm [done]
+.
+Preloading: libXrender1-0.9.13-1.1.x86_64.rpm [done]
+.
+Preloading: libXfixes3-6.0.2-2.6.x86_64.rpm [done]
+.
+Preloading: libXext6-1.3.7-1.6.x86_64.rpm [done]
+.
+Preloading: libXdamage1-1.1.7-1.6.x86_64.rpm [done]
+.
+Preloading: libXcomposite1-0.4.7-1.6.x86_64.rpm [done]
+.
+Preloading: libwebrtc-audio-processing-2-1-2.1+git.4-2.8.x86_64.rpm [done]
+..
+Preloading: libharfbuzz0-15.2.0-1.2.x86_64.rpm [done]
+.
+Preloading: libfreetype6-2.15.0-2.2.x86_64.rpm [done]
+.
+Preloading: libwayland-cursor0-1.26.0-1.3.x86_64.rpm [done]
+.
+Preloading: fontconfig-2.18.4-2.1.x86_64.rpm [done]
+.
+Preloading: libfontconfig1-2.18.4-2.1.x86_64.rpm [done]
+.
+Preloading: gstreamer-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libmp3lame0-4.0-1.2.x86_64.rpm [done]
+.
+Preloading: libhogweed7-4.0-1.2.x86_64.rpm [done]
+.
+Preloading: libtheoraenc2-1.2.0-4.1.x86_64.rpm [done]
+.
+Preloading: libFLAC14-1.5.0-1.7.x86_64.rpm [done]
+.
+Preloading: libdrm_intel1-2.4.134-2.3.x86_64.rpm [done]
+.
+Preloading: pkgconf-2.5.1-2.1.x86_64.rpm [done]
+.
+Preloading: libzvbi0-0.2.46-2.2.x86_64.rpm [done]
+.
+Preloading: libwebp7-1.6.0-2.4.x86_64.rpm [done]
+.
+Preloading: libplacebo387-7.387.0-1.2.x86_64.rpm [done]
+.
+Preloading: libthai0-0.1.30-1.6.x86_64.rpm [done]
+.
+Preloading: libzmq5-4.3.5-1.12.x86_64.rpm [done]
+.
+Preloading: krb5-1.22.4-1.1.x86_64.rpm [done]
+.
+Preloading: libaom3-3.15.2-1.2.x86_64.rpm [done]
+.
+Preloading: librist4-0.2.20-1.3.x86_64.rpm [done]
+.
+Preloading: libsord-0-0-0.16.22-1.4.x86_64.rpm [done]
+.
+Preloading: gio-branding-openSUSE-42.1-6.8.noarch.rpm [done]
+.
+Preloading: libgio-2_0-0-2.90.3-1.1.x86_64.rpm [done]
+.
+Preloading: glib2-tools-2.90.3-1.1.x86_64.rpm [done]
+.
+Preloading: cups-config-2.4.21-2.1.x86_64.rpm [done]
+.
+Preloading: libtiff6-4.7.2-1.3.x86_64.rpm [done]
+.
+Preloading: libavahi-client3-0.8-46.1.x86_64.rpm [done]
+.
+Preloading: libshaderc_shared1-2026.5-1.1.x86_64.rpm [done]
+.
+Preloading: libvorbis0-1.3.7-6.1.x86_64.rpm [done]
+.
+Preloading: libxcb-sync1-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libxcb-shm0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libxcb-render0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libxcb-glx0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libxcb-randr0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libxcb-present0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libgdk_pixbuf-2_0-0-2.44.8-1.2.x86_64.rpm [done]
+.
+Preloading: libcairo-gobject2-1.18.6-1.2.x86_64.rpm [done]
+.
+Preloading: libpango-1_0-0-1.58.3-1.1.x86_64.rpm [done]
+.
+Preloading: alsa-1.2.16.1-3.2.x86_64.rpm [done]
+.
+Preloading: libswscale9-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: alsa-utils-1.2.16-1.4.x86_64.rpm [done]
+.
+Preloading: libswresample6-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: Mesa-libGL1-26.2.8-1.1.x86_64.rpm [done]
+.
+Preloading: libatk-bridge-2_0-0-2.62.2-1.1.x86_64.rpm [done]
+.
+Preloading: librsvg-2-2-2.63.4-2.1.x86_64.rpm [done]
+.
+Preloading: libavcodec62-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: libva-drm2-2.24.1-1.2.x86_64.rpm [done]
+.
+Preloading: libgstallocators-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+..
+Preloading: libcamera0_8-0.8.0-1.1.x86_64.rpm [done]
+.
+Preloading: libavformat62-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: libatspi0-2.62.2-1.1.x86_64.rpm [done]
+.
+Preloading: gtk3-tools-3.24.52+git59.b30343717d-1.2.x86_64.rpm [done]
+.
+Preloading: libgsttag-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libgtk-3-0-3.24.52+git59.b30343717d-1.2.x86_64.rpm [done]
+.
+Preloading: libavfilter11-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: pipewire-spa-plugins-0_2-1.6.12-1.1.x86_64.rpm [done]
+.
+Preloading: libxcb-xfixes0-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libgstvideo-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: gstreamer-plugins-base-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libpipewire-0_3-0-1.6.12-1.1.x86_64.rpm [done]
+.
+Preloading: pipewire-modules-0_3-1.6.12-1.1.x86_64.rpm [done]
+.
+Preloading: libgstapp-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libgstgl-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libgstriff-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: gstreamer-plugin-pipewire-1.6.12-1.1.x86_64.rpm [done]
+.
+Preloading: libXinerama1-1.1.6-1.6.x86_64.rpm [done]
+.
+Preloading: libcups2-2.4.21-2.1.x86_64.rpm [done]
+.
+Preloading: libopenmpt0-0.8.11-1.1.x86_64.rpm [done]
+.
+Preloading: libsndfile1-1.2.2-9.2.x86_64.rpm [done]
+.
+Preloading: xkeyboard-config-2.48-3.1.noarch.rpm [done]
+.
+Preloading: hwdata-0.414-1.1.noarch.rpm [done]
+.
+Preloading: liblilv-0-0-0.28.0-2.1.x86_64.rpm [done]
+.
+Preloading: libXcursor1-1.2.3-1.8.x86_64.rpm [done]
+.
+Preloading: libvulkan_lvp-26.2.8-1.3.x86_64.rpm [done]
+.
+Preloading: libvdpau1-1.5-6.1.x86_64.rpm [done]
+.
+Preloading: libva-x11-2-2.24.1-1.2.x86_64.rpm [done]
+.
+Preloading: libXxf86vm1-1.1.7-1.6.x86_64.rpm [done]
+.
+Preloading: glycin-loaders-2.2.6-2.2.x86_64.rpm [done]
+.
+Preloading: libXv1-1.0.13-1.7.x86_64.rpm [done]
+.
+Preloading: libXrandr2-1.5.5-1.6.x86_64.rpm [done]
+.
+Preloading: libXtst6-1.2.6-1.1.x86_64.rpm [done]
+.
+Preloading: libXi6-1.8.4-1.2.x86_64.rpm [done]
+.
+Preloading: libyuv0-20261012+1e2e3a35-1.1.x86_64.rpm [done]
+.
+Preloading: libgstaudio-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libgstpbutils-1_0-0-1.28.10-1.1.x86_64.rpm [done]
+.
+Preloading: libbluray4-1.5.2-1.1.x86_64.rpm [done]
+.
+Preloading: libglycin-2-0-2.2.6-2.2.x86_64.rpm [done]
+.
+Preloading: libpulse0-17.0-8.1.x86_64.rpm [done]
+.
+Preloading: libxkbcommon0-1.13.3-1.1.x86_64.rpm [done]
+.
+Preloading: pciutils-3.15.0-1.2.x86_64.rpm [done]
+.
+Preloading: libavutil60-8.1.3-6.1.x86_64.rpm [done]
+.
+Preloading: Mesa-26.2.8-1.1.x86_64.rpm [done]
+.
+Preloading: libglvnd-1.7.0-2.5.x86_64.rpm [done]
+..
+Preloading: Mesa-dri-26.2.8-1.3.x86_64.rpm [done]
+.
+Preloading: Mesa-libEGL1-26.2.8-1.1.x86_64.rpm [done]
+.
+Preloading: liblc3-1-1.1.3-2.1.x86_64.rpm [done]
+.
+Preloading: libfdk-aac2-2.0.3-1.3.x86_64.rpm [done]
+.
+Preloading: libfftw3-3-3.3.11-1.2.x86_64.rpm [done]
+.
+Preloading: libfreeaptx0-0.2.2-2.2.x86_64.rpm [done]
+.
+Preloading: libfribidi0-1.0.17-1.1.x86_64.rpm [done]
+.
+Preloading: libgdbm6-1.26-1.6.x86_64.rpm [done]
+.
+Preloading: libgmodule-2_0-0-2.90.3-1.1.x86_64.rpm [done]
+.
+Preloading: libgobject-2_0-0-2.90.3-1.1.x86_64.rpm [done]
+.
+Preloading: libcairo2-1.18.6-1.2.x86_64.rpm [done]
+.
+Preloading: libgomp1-16.2.1+git9901-1.2.x86_64.rpm [done]
+.
+Preloading: libgraphite2-3-1.3.15-1.4.x86_64.rpm [done]
+.
+Preloading: libass9-0.17.5-2.1.x86_64.rpm [done]
+.
+Preloading: libhwy1-1.4.0-4.1.x86_64.rpm [done]
+.
+Preloading: libjbig2-2.2-1.1.x86_64.rpm [done]
+.
+Preloading: libkeyutils1-1.6.3-7.10.x86_64.rpm [done]
+.
+Preloading: libkmod2-34.4-2.1.x86_64.rpm [done]
+.
+Preloading: libexpat1-2.11.0-2.1.x86_64.rpm [done]
+.
+Preloading: liblcms2-2-2.20-1.2.x86_64.rpm [done]
+.
+Preloading: libldac2-2.0.2.6-1.2.x86_64.rpm [done]
+.
+Preloading: libleancrypto1-1.8.0-3.3.x86_64.rpm [done]
+.
+Preloading: libmpg123-0-1.34.1-1.1.x86_64.rpm [done]
+.
+Preloading: libmysofa1-1.3.5-1.2.x86_64.rpm [done]
+.
+Preloading: libnettle9-4.0-1.2.x86_64.rpm [done]
+.
+Preloading: liboapv11-1.1.3.0-1.2.x86_64.rpm [done]
+.
+Preloading: libogg0-1.3.6-1.6.x86_64.rpm [done]
+.
+Preloading: libopencore-amrnb0-0.1.6-1.12.x86_64.rpm [done]
+.
+Preloading: libopencore-amrwb0-0.1.6-1.12.x86_64.rpm [done]
+.
+Preloading: libopenjp2-7-2.5.4-2.7.x86_64.rpm [done]
+.
+Preloading: libopus0-1.6.1-2.1.x86_64.rpm [done]
+.
+Preloading: liborc-0_4-0-0.4.44-1.2.x86_64.rpm [done]
+.
+Preloading: libpci3-3.15.0-1.2.x86_64.rpm [done]
+.
+Preloading: libbrotlicommon1-1.2.1-1.2.x86_64.rpm [done]
+.
+Preloading: libXft2-2.3.9-1.6.x86_64.rpm [done]
+.
+Preloading: libjpeg8-8.3.2-86.2.x86_64.rpm [done]
+.
+Preloading: gtk3-data-3.24.52+git59.b30343717d-1.2.noarch.rpm [done]
+.
+Preloading: gtk3-schema-3.24.52+git59.b30343717d-1.2.noarch.rpm [done]
+.
+Preloading: bubblewrap-0.13.1-1.1.x86_64.rpm [done]
+.
+Preloading: hicolor-icon-theme-0.18-1.6.noarch.rpm [done]
+.
+Preloading: dbus-1-common-1.14.10-5.7.noarch.rpm [done]
+.
+Preloading: libSPIRV-Tools-2026_5_rc1-2026.5~rc1-1.1.x86_64.rpm [done]
+.
+Preloading: libX11-data-1.8.14-2.1.noarch.rpm [done]
+.
+Preloading: libXau6-1.0.12-3.1.x86_64.rpm [done]
+.
+Preloading: libabsl_raw_logging_internal2608_0_0-20260817.0-1.2.x86_64.rpm [done]
+.
+Preloading: libabsl_throw_delegate2608_0_0-20260817.0-1.2.x86_64.rpm [done]
+.
+Preloading: libasound2-1.2.16.1-3.2.x86_64.rpm [done]
+.
+Preloading: libavahi-common3-0.8-46.1.x86_64.rpm [done]
+..
+Preloading: libbluetooth3-5.88-2.2.x86_64.rpm [done]
+.
+Preloading: libpciaccess0-0.19.1-1.1.x86_64.rpm [done]
+.
+Preloading: libbs2b0-3.1.0-14.10.x86_64.rpm [done]
+.
+Preloading: libcjson1-1.7.19-3.3.x86_64.rpm [done]
+.
+Preloading: libgsm1-1.0.24-2.1.x86_64.rpm [done]
+.
+Preloading: libcodec2-1_2-1.2.0-2.8.x86_64.rpm [done]
+.
+Preloading: libcom_err2-1.47.4-2.2.x86_64.rpm [done]
+.
+Preloading: libdav1d7-1.5.5-1.1.x86_64.rpm [done]
+.
+Preloading: libdialog15-1.3-14.2.x86_64.rpm [done]
+.
+Preloading: libdisplay-info3-0.3.0-2.6.x86_64.rpm [done]
+.
+Preloading: libdovi3-3.4.0-1.4.x86_64.rpm [done]
+.
+Preloading: libdrm2-2.4.134-2.3.x86_64.rpm [done]
+.
+Preloading: libebur128-1-1.2.6-2.8.x86_64.rpm [done]
+.
+Preloading: libLerc4-4.2.0-1.2.x86_64.rpm [done]
+.
+Preloading: libedit0-20250104.3.1-1.6.x86_64.rpm [done]
+.
+Preloading: libelf1-0.196-2.2.x86_64.rpm [done]
+.
+Preloading: alsa-ucm-conf-1.2.16.1-1.3.noarch.rpm [done]
+.
+Preloading: libxvidcore4-1.3.7-4.6.x86_64.rpm [done]
+.
+Preloading: libyaml-0-2-0.2.5-2.12.x86_64.rpm [done]
+.
+Preloading: libzimg2-3.0.6+20260720.g1ad1895-1.2.x86_64.rpm [done]
+.
+Preloading: libzix-0-0-0.8.2-1.1.x86_64.rpm [done]
+.
+Preloading: perl-base-5.44.0-1.3.x86_64.rpm [done]
+.
+Preloading: libSvtAv1Enc4-4.3.0-3.1.x86_64.rpm [done]
+.
+Preloading: pkgconf-m4-2.5.1-2.1.noarch.rpm [done]
+.
+Preloading: shared-mime-info-2.5.1-1.2.x86_64.rpm [done]
+.
+Preloading: tree-2.3.2-1.4.x86_64.rpm [done]
+.
+Preloading: libdbus-1-3-1.14.10-5.7.x86_64.rpm [done]
+.
+Preloading: libglslang16-16.7.0-3.1.x86_64.rpm [done]
+.
+Preloading: libX11-xcb1-1.8.14-2.1.x86_64.rpm [done]
+.
+Preloading: libxcb1-1.17.0-2.8.x86_64.rpm [done]
+.
+Preloading: libabsl_strings_internal2608_0_0-20260817.0-1.2.x86_64.rpm [done]
+.
+Preloading: libatopology2-1.2.16.1-3.2.x86_64.rpm [done]
+.
+Preloading: libxshmfence1-1.3.3-1.7.x86_64.rpm [done]
+.
+Preloading: libbrotlienc1-1.2.1-1.2.x86_64.rpm [done]
+.
+Preloading: libbrotlidec1-1.2.1-1.2.x86_64.rpm [done]
+.
+Preloading: dialog-1.3-14.2.x86_64.rpm [done]
+.
+Preloading: libepoxy0-1.5.10-3.1.x86_64.rpm [done]
+.
+Preloading: libgbm1-26.2.8-1.1.x86_64.rpm [done]
+.
+Preloading: libdrm_amdgpu1-2.4.134-2.3.x86_64.rpm [done]
+.
+Preloading: libdw1-0.196-2.2.x86_64.rpm [done]
+.
+Preloading: librubberband3-4.0.0-1.6.x86_64.rpm [done]
+.
+Preloading: libgdbm_compat4-1.26-1.6.x86_64.rpm [done]
+.
+Preloading: libgudev-1_0-0-238-1.12.x86_64.rpm [done]
+.
+Preloading: libgraphene-1_0-0-1.10.8-3.2.x86_64.rpm [done]
+.
+Preloading: libatk-1_0-0-2.62.2-1.1.x86_64.rpm [done]
+.
+Preloading: system-user-lp-20250822-3.1.noarch.rpm [done]
+..
+Preloading: libdatrie1-0.2.14-3.1.x86_64.rpm [done]
+.
+Preloading: libvidstab1_2-1.1.2-1.2.x86_64.rpm [done]
+.
+Preloading: libsoxr0-0.1.3-4.2.x86_64.rpm [done]
+.
+Preloading: libpixman-1-0-0.46.4-2.6.x86_64.rpm [done]
+.
+Preloading: libpkgconf7-2.5.1-2.1.x86_64.rpm [done]
+.
+Preloading: libpng16-16-1.6.59-1.2.x86_64.rpm [done]
+.
+Preloading: librav1e0_8-0.8.1-3.2.x86_64.rpm [done]
+.
+Preloading: libsamplerate0-0.2.2-4.1.x86_64.rpm [done]
+.
+Preloading: libsbc1-2.2-2.1.x86_64.rpm [done]
+.
+Preloading: libseccomp2-2.6.2-2.1.x86_64.rpm [done]
+.
+Preloading: libserd-0-0-0.32.10-2.1.x86_64.rpm [done]
+.
+Preloading: libsharpyuv0-1.6.0-2.4.x86_64.rpm [done]
+.
+Preloading: libsodium26-1.0.22-2.2.x86_64.rpm [done]
+.
+Preloading: libspeex1-1.2.1-3.2.x86_64.rpm [done]
+.
+Preloading: libpgm-5_3-0-5.3.128-3.6.x86_64.rpm [done]
+.
+Preloading: libsrt1_5-1.5.7-1.2.x86_64.rpm [done]
+.
+Preloading: libtheoradec2-1.2.0-4.1.x86_64.rpm [done]
+.
+Preloading: libudfread3-1.2.0-1.6.x86_64.rpm [done]
+.
+Preloading: libssh-config-0.11.5-3.2.noarch.rpm [done]
+.
+Preloading: libunibreak6-6.1-1.6.x86_64.rpm [done]
+.
+Preloading: libtwolame0-0.4.0-1.26.x86_64.rpm [done]
+.
+Preloading: libva2-2.24.1-1.2.x86_64.rpm [done]
+.
+Preloading: libunwind8-1.8.3-3.4.x86_64.rpm [done]
+.
+Preloading: libverto1-0.3.2-4.1.x86_64.rpm [done]
+.
+Preloading: libvo-amrwbenc0-0.1.3+5-1.11.x86_64.rpm [done]
+.
+Preloading: libvpl2-2.17.0-1.3.x86_64.rpm [done]
+.
+Preloading: libthai-data-0.1.30-1.6.x86_64.rpm [done]
+.
+Preloading: libvpx12-1.17.0-1.2.x86_64.rpm [done]
+.
+Preloading: libvulkan1-1.4.370-1.1.x86_64.rpm [done]
+.
+Preloading: libwayland-egl1-1.26.0-1.3.x86_64.rpm [done]
+.
+Preloading: libLLVM23-23.1.8-1.1.x86_64.rpm [done]
+..
+Preloading: libvmaf3-3.2.1-1.2.x86_64.rpm [done]
+.
+Preloading: libwayland-client0-1.26.0-1.3.x86_64.rpm [done]
+.
+Preloading: libopenh264-8-2.6.0-2.suse1699.10.x86_64.rpm [done]
+.done]
+Retrieving: libopenh264-8-2.6.0-2.suse1699.10.x86_64 (Open H.264 Codec (openSUSE Tumbleweed)) (1/247), 460.0 KiB    
+Retrieving: bubblewrap-0.13.1-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (2/247),  67.8 KiB    
+Retrieving: dbus-1-common-1.14.10-5.7.noarch (openSUSE-Tumbleweed-Oss) (3/247),  18.8 KiB    
+Retrieving: gtk3-data-3.24.52+git59.b30343717d-1.2.noarch (openSUSE-Tumbleweed-Oss) (4/247),  21.9 KiB    
+Retrieving: gtk3-schema-3.24.52+git59.b30343717d-1.2.noarch (openSUSE-Tumbleweed-Oss) (5/247),  21.5 KiB    
+Retrieving: hicolor-icon-theme-0.18-1.6.noarch (openSUSE-Tumbleweed-Oss) (6/247),  76.3 KiB    
+Retrieving: libLerc4-4.2.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (7/247), 225.5 KiB    
+Retrieving: libSPIRV-Tools-2026_5_rc1-2026.5~rc1-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (8/247),   1.8 MiB    
+Retrieving: libSvtAv1Enc4-4.3.0-3.1.x86_64 (openSUSE-Tumbleweed-Oss) (9/247),   2.0 MiB    
+Retrieving: libX11-data-1.8.14-2.1.noarch (openSUSE-Tumbleweed-Oss) (10/247), 143.3 KiB    
+Retrieving: libXau6-1.0.12-3.1.x86_64 (openSUSE-Tumbleweed-Oss) (11/247),  16.0 KiB    
+Retrieving: libabsl_raw_logging_internal2608_0_0-20260817.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (12/247),  26.4 KiB    
+Retrieving: libabsl_throw_delegate2608_0_0-20260817.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (13/247),  27.2 KiB    
+Retrieving: libasound2-1.2.16.1-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (14/247), 467.5 KiB    
+Retrieving: libavahi-common3-0.8-46.1.x86_64 (openSUSE-Tumbleweed-Oss) (15/247),  32.7 KiB    
+Retrieving: libbluetooth3-5.88-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (16/247), 123.7 KiB    
+Retrieving: libbrotlicommon1-1.2.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (17/247),  66.2 KiB    
+Retrieving: libbs2b0-3.1.0-14.10.x86_64 (openSUSE-Tumbleweed-Oss) (18/247),  18.5 KiB    
+Retrieving: libcjson1-1.7.19-3.3.x86_64 (openSUSE-Tumbleweed-Oss) (19/247),  41.3 KiB    
+Retrieving: libcodec2-1_2-1.2.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (20/247), 661.4 KiB    
+Retrieving: libcom_err2-1.47.4-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (21/247),  29.1 KiB    
+Retrieving: libdatrie1-0.2.14-3.1.x86_64 (openSUSE-Tumbleweed-Oss) (22/247),  51.6 KiB    
+Retrieving: libdav1d7-1.5.5-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (23/247), 655.3 KiB    
+Retrieving: libdialog15-1.3-14.2.x86_64 (openSUSE-Tumbleweed-Oss) (24/247), 134.5 KiB    
+Retrieving: libdisplay-info3-0.3.0-2.6.x86_64 (openSUSE-Tumbleweed-Oss) (25/247),  82.0 KiB    
+Retrieving: libdovi3-3.4.0-1.4.x86_64 (openSUSE-Tumbleweed-Oss) (26/247), 352.3 KiB    
+Retrieving: libdrm2-2.4.134-2.3.x86_64 (openSUSE-Tumbleweed-Oss) (27/247),  53.8 KiB    
+Retrieving: libebur128-1-1.2.6-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (28/247),  23.9 KiB    
+Retrieving: libedit0-20250104.3.1-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (29/247), 107.0 KiB    
+Retrieving: libelf1-0.196-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (30/247),  64.6 KiB    
+Retrieving: libepoxy0-1.5.10-3.1.x86_64 (openSUSE-Tumbleweed-Oss) (31/247), 228.1 KiB    
+Retrieving: libexpat1-2.11.0-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (32/247), 106.6 KiB    
+Retrieving: libfdk-aac2-2.0.3-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (33/247), 339.9 KiB    
+Retrieving: libfftw3-3-3.3.11-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (34/247),   1.4 MiB    
+Retrieving: libfreeaptx0-0.2.2-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (35/247),  28.1 KiB    
+Retrieving: libfribidi0-1.0.17-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (36/247),  42.1 KiB    
+Retrieving: libgdbm6-1.26-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (37/247),  56.4 KiB    
+Retrieving: libgmodule-2_0-0-2.90.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (38/247),  78.9 KiB    
+Retrieving: libgobject-2_0-0-2.90.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (39/247), 221.0 KiB    
+Retrieving: libgomp1-16.2.1+git9901-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (40/247), 220.4 KiB    
+Retrieving: libgraphite2-3-1.3.15-1.4.x86_64 (openSUSE-Tumbleweed-Oss) (41/247),  70.5 KiB    
+Retrieving: libgsm1-1.0.24-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (42/247),  31.1 KiB    
+Retrieving: libhwy1-1.4.0-4.1.x86_64 (openSUSE-Tumbleweed-Oss) (43/247), 470.8 KiB    
+Retrieving: libjbig2-2.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (44/247),  38.2 KiB    
+Retrieving: libjpeg8-8.3.2-86.2.x86_64 (openSUSE-Tumbleweed-Oss) (45/247), 269.8 KiB    
+Retrieving: libkeyutils1-1.6.3-7.10.x86_64 (openSUSE-Tumbleweed-Oss) (46/247),  26.4 KiB    
+Retrieving: libkmod2-34.4-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (47/247),  61.0 KiB    
+Retrieving: liblc3-1-1.1.3-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (48/247), 105.4 KiB    
+Retrieving: liblcms2-2-2.20-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (49/247), 187.3 KiB    
+Retrieving: libldac2-2.0.2.6-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (50/247),  40.5 KiB    
+Retrieving: libleancrypto1-1.8.0-3.3.x86_64 (openSUSE-Tumbleweed-Oss) (51/247),   1.3 MiB    
+Retrieving: libmpg123-0-1.34.1-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (52/247), 209.6 KiB    
+Retrieving: libmysofa1-1.3.5-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (53/247),   1.1 MiB    
+Retrieving: libnettle9-4.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (54/247), 193.1 KiB    
+Retrieving: liboapv11-1.1.3.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (55/247),  74.0 KiB    
+Retrieving: libogg0-1.3.6-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (56/247),  32.2 KiB    
+Retrieving: libopencore-amrnb0-0.1.6-1.12.x86_64 (openSUSE-Tumbleweed-Oss) (57/247), 105.9 KiB    
+Retrieving: libopencore-amrwb0-0.1.6-1.12.x86_64 (openSUSE-Tumbleweed-Oss) (58/247),  58.9 KiB    
+Retrieving: libopenjp2-7-2.5.4-2.7.x86_64 (openSUSE-Tumbleweed-Oss) (59/247), 184.6 KiB    
+Retrieving: libopus0-1.6.1-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (60/247), 253.7 KiB    
+Retrieving: liborc-0_4-0-0.4.44-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (61/247), 321.7 KiB    
+Retrieving: libpci3-3.15.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (62/247),  55.2 KiB    
+Retrieving: libpciaccess0-0.19.1-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (63/247),  28.1 KiB    
+Retrieving: libpgm-5_3-0-5.3.128-3.6.x86_64 (openSUSE-Tumbleweed-Oss) (64/247), 183.4 KiB    
+Retrieving: libpixman-1-0-0.46.4-2.6.x86_64 (openSUSE-Tumbleweed-Oss) (65/247), 295.2 KiB    
+Retrieving: libpkgconf7-2.5.1-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (66/247),  45.8 KiB    
+Retrieving: libpng16-16-1.6.59-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (67/247), 157.7 KiB    
+Retrieving: librav1e0_8-0.8.1-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (68/247),   1.0 MiB    
+Retrieving: libsamplerate0-0.2.2-4.1.x86_64 (openSUSE-Tumbleweed-Oss) (69/247),   1.3 MiB    
+Retrieving: libsbc1-2.2-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (70/247),  50.3 KiB    
+Retrieving: libseccomp2-2.6.2-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (71/247),  66.5 KiB    
+Retrieving: libserd-0-0-0.32.10-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (72/247),  60.7 KiB    
+Retrieving: libsharpyuv0-1.6.0-2.4.x86_64 (openSUSE-Tumbleweed-Oss) (73/247),  20.9 KiB    
+Retrieving: libsodium26-1.0.22-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (74/247), 213.7 KiB    
+Retrieving: libspeex1-1.2.1-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (75/247),  67.4 KiB    
+Retrieving: libsrt1_5-1.5.7-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (76/247), 389.9 KiB    
+Retrieving: libssh-config-0.11.5-3.2.noarch (openSUSE-Tumbleweed-Oss) (77/247),  16.3 KiB    
+Retrieving: libthai-data-0.1.30-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (78/247), 156.8 KiB    
+Retrieving: libtheoradec2-1.2.0-4.1.x86_64 (openSUSE-Tumbleweed-Oss) (79/247),  55.4 KiB    
+Retrieving: libtwolame0-0.4.0-1.26.x86_64 (openSUSE-Tumbleweed-Oss) (80/247),  59.2 KiB    
+Retrieving: libudfread3-1.2.0-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (81/247),  31.1 KiB    
+Retrieving: libunibreak6-6.1-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (82/247),  31.6 KiB    
+Retrieving: libunwind8-1.8.3-3.4.x86_64 (openSUSE-Tumbleweed-Oss) (83/247),  69.0 KiB    
+Retrieving: libva2-2.24.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (84/247),  90.0 KiB    
+Retrieving: libverto1-0.3.2-4.1.x86_64 (openSUSE-Tumbleweed-Oss) (85/247),  20.0 KiB    
+Retrieving: libvmaf3-3.2.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (86/247), 338.3 KiB    
+Retrieving: libvo-amrwbenc0-0.1.3+5-1.11.x86_64 (openSUSE-Tumbleweed-Oss) (87/247),  82.5 KiB    
+Retrieving: libvpl2-2.17.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (88/247), 150.3 KiB    
+Retrieving: libvpx12-1.17.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (89/247), 882.5 KiB    
+Retrieving: libvulkan1-1.4.370-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (90/247), 178.3 KiB    
+Retrieving: libwayland-client0-1.26.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (91/247),  38.6 KiB    
+Retrieving: libwayland-egl1-1.26.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (92/247),  12.6 KiB    
+Retrieving: libxshmfence1-1.3.3-1.7.x86_64 (openSUSE-Tumbleweed-Oss) (93/247),  11.9 KiB    
+Retrieving: libxvidcore4-1.3.7-4.6.x86_64 (openSUSE-Tumbleweed-Oss) (94/247), 228.3 KiB    
+Retrieving: libyaml-0-2-0.2.5-2.12.x86_64 (openSUSE-Tumbleweed-Oss) (95/247),  60.4 KiB    
+Retrieving: libzimg2-3.0.6+20260720.g1ad1895-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (96/247), 244.5 KiB    
+Retrieving: libzix-0-0-0.8.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (97/247),  34.5 KiB    
+Retrieving: perl-base-5.44.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (98/247),   1.7 MiB    
+Retrieving: pkgconf-m4-2.5.1-2.1.noarch (openSUSE-Tumbleweed-Oss) (99/247),  19.2 KiB    
+Retrieving: shared-mime-info-2.5.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (100/247), 397.1 KiB    
+Retrieving: system-user-lp-20250822-3.1.noarch (openSUSE-Tumbleweed-Oss) (101/247),   8.6 KiB    
+Retrieving: tree-2.3.2-1.4.x86_64 (openSUSE-Tumbleweed-Oss) (102/247),  86.7 KiB    
+Retrieving: libdbus-1-3-1.14.10-5.7.x86_64 (openSUSE-Tumbleweed-Oss) (103/247), 150.5 KiB    
+Retrieving: libglslang16-16.7.0-3.1.x86_64 (openSUSE-Tumbleweed-Oss) (104/247),   1.2 MiB    
+Retrieving: libX11-xcb1-1.8.14-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (105/247),  18.5 KiB    
+Retrieving: libxcb1-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (106/247),  54.1 KiB    
+Retrieving: libabsl_strings_internal2608_0_0-20260817.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (107/247),  28.1 KiB    
+Retrieving: libatopology2-1.2.16.1-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (108/247),  68.4 KiB    
+Retrieving: alsa-ucm-conf-1.2.16.1-1.3.noarch (openSUSE-Tumbleweed-Oss) (109/247), 230.7 KiB    
+Retrieving: libbrotlienc1-1.2.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (110/247), 270.5 KiB    
+Retrieving: libbrotlidec1-1.2.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (111/247),  32.1 KiB    
+Retrieving: dialog-1.3-14.2.x86_64 (openSUSE-Tumbleweed-Oss) (112/247), 114.8 KiB    
+Retrieving: libgbm1-26.2.8-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (113/247),  65.4 KiB    
+Retrieving: libdrm_amdgpu1-2.4.134-2.3.x86_64 (openSUSE-Tumbleweed-Oss) (114/247),  41.5 KiB    
+Retrieving: libLLVM23-23.1.8-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (115/247),  33.9 MiB    
+Retrieving: libdw1-0.196-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (116/247), 265.2 KiB    
+Retrieving: librubberband3-4.0.0-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (117/247), 183.6 KiB    
+Retrieving: libgdbm_compat4-1.26-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (118/247),  26.9 KiB    
+Retrieving: libgudev-1_0-0-238-1.12.x86_64 (openSUSE-Tumbleweed-Oss) (119/247),  31.9 KiB    
+Retrieving: libgraphene-1_0-0-1.10.8-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (120/247),  54.0 KiB    
+Retrieving: libatk-1_0-0-2.62.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (121/247),  70.5 KiB    
+Retrieving: libvidstab1_2-1.1.2-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (122/247),  44.7 KiB    
+Retrieving: libsoxr0-0.1.3-4.2.x86_64 (openSUSE-Tumbleweed-Oss) (123/247),  99.2 KiB    
+Retrieving: libyuv0-20261012+1e2e3a35-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (124/247), 214.2 KiB    
+Retrieving: libtiff6-4.7.2-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (125/247), 246.8 KiB    
+Retrieving: libmp3lame0-4.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (126/247), 135.6 KiB    
+Retrieving: libhogweed7-4.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (127/247), 224.8 KiB    
+Retrieving: libvorbis0-1.3.7-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (128/247), 107.3 KiB    
+Retrieving: libtheoraenc2-1.2.0-4.1.x86_64 (openSUSE-Tumbleweed-Oss) (129/247), 110.8 KiB    
+Retrieving: libFLAC14-1.5.0-1.7.x86_64 (openSUSE-Tumbleweed-Oss) (130/247), 256.6 KiB    
+Retrieving: libdrm_intel1-2.4.134-2.3.x86_64 (openSUSE-Tumbleweed-Oss) (131/247),  82.1 KiB    
+Retrieving: pkgconf-2.5.1-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (132/247),  58.4 KiB    
+Retrieving: libzvbi0-0.2.46-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (133/247), 247.3 KiB    
+Retrieving: libwebp7-1.6.0-2.4.x86_64 (openSUSE-Tumbleweed-Oss) (134/247), 255.4 KiB    
+Retrieving: libthai0-0.1.30-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (135/247),  25.3 KiB    
+Retrieving: libzmq5-4.3.5-1.12.x86_64 (openSUSE-Tumbleweed-Oss) (136/247), 265.9 KiB    
+Retrieving: libva-drm2-2.24.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (137/247),  18.2 KiB    
+Retrieving: krb5-1.22.4-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (138/247), 756.9 KiB    
+Retrieving: libaom3-3.15.2-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (139/247),   1.9 MiB    
+Retrieving: libwayland-cursor0-1.26.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (140/247),  19.7 KiB    
+Retrieving: libsord-0-0-0.16.22-1.4.x86_64 (openSUSE-Tumbleweed-Oss) (141/247),  25.5 KiB    
+Retrieving: gio-branding-openSUSE-42.1-6.8.noarch (openSUSE-Tumbleweed-Oss) (142/247),  13.3 KiB    
+Retrieving: libgio-2_0-0-2.90.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (143/247), 787.6 KiB    
+Retrieving: glib2-tools-2.90.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (144/247), 189.2 KiB    
+Retrieving: cups-config-2.4.21-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (145/247), 296.9 KiB    
+Retrieving: libavahi-client3-0.8-46.1.x86_64 (openSUSE-Tumbleweed-Oss) (146/247),  37.7 KiB    
+Retrieving: libshaderc_shared1-2026.5-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (147/247),  49.7 KiB    
+Retrieving: libxcb-xfixes0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (148/247),  17.2 KiB    
+Retrieving: libxcb-sync1-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (149/247),  16.7 KiB    
+Retrieving: libxcb-shm0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (150/247),  13.4 KiB    
+Retrieving: libxcb-render0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (151/247),  23.2 KiB    
+Retrieving: libxcb-randr0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (152/247),  24.8 KiB    
+Retrieving: libxcb-present0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (153/247),  13.3 KiB    
+Retrieving: libxcb-glx0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (154/247),  31.0 KiB    
+Retrieving: libxcb-dri3-0-1.17.0-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (155/247),  14.7 KiB    
+Retrieving: libX11-6-1.8.14-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (156/247), 678.6 KiB    
+Retrieving: libabsl_strings2608_0_0-20260817.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (157/247),  89.5 KiB    
+Retrieving: libjxl0_13-0.13.0-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (158/247),   1.0 MiB    
+Retrieving: libheif1-1.23.7-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (159/247), 772.8 KiB    
+Retrieving: libfreetype6-2.15.0-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (160/247), 604.5 KiB    
+Retrieving: libcamera-base0_8-0.8.0-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (161/247),  81.8 KiB    
+Retrieving: perl-5.44.0-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (162/247),   8.5 MiB    
+Retrieving: libspandsp4-3.1.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (163/247), 387.0 KiB    
+Retrieving: libgnutls30-3.8.13-5.2.x86_64 (openSUSE-Tumbleweed-Oss) (164/247),   1.0 MiB    
+Retrieving: libvorbisfile3-1.3.7-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (165/247),  25.6 KiB    
+Retrieving: libvorbisenc2-1.3.7-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (166/247),  85.6 KiB    
+Retrieving: pkgconf-pkg-config-2.5.1-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (167/247),  14.4 KiB    
+Retrieving: libwebpmux3-1.6.0-2.4.x86_64 (openSUSE-Tumbleweed-Oss) (168/247),  30.5 KiB    
+Retrieving: libssh4-0.11.5-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (169/247), 243.4 KiB    
+Retrieving: libsratom-0-0-0.6.22-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (170/247),  28.4 KiB    
+Retrieving: libgstreamer-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (171/247), 967.6 KiB    
+Retrieving: gstreamer-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (172/247), 515.2 KiB    
+Retrieving: libcolord2-1.4.8-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (173/247), 156.4 KiB    
+Retrieving: gdk-pixbuf-query-loaders-2.44.8-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (174/247),  20.7 KiB    
+Retrieving: libplacebo387-7.387.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (175/247), 482.9 KiB    
+Retrieving: Mesa-vulkan-device-select-26.2.8-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (176/247), 100.8 KiB    
+Retrieving: libXrender1-0.9.13-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (177/247),  28.4 KiB    
+Retrieving: libXfixes3-6.0.2-2.6.x86_64 (openSUSE-Tumbleweed-Oss) (178/247),  19.1 KiB    
+Retrieving: libXext6-1.3.7-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (179/247),  38.0 KiB    
+Retrieving: libXdamage1-1.1.7-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (180/247),  12.3 KiB    
+Retrieving: libXcomposite1-0.4.7-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (181/247),  12.6 KiB    
+Retrieving: libwebrtc-audio-processing-2-1-2.1+git.4-2.8.x86_64 (openSUSE-Tumbleweed-Oss) (182/247), 436.4 KiB    
+Retrieving: libharfbuzz0-15.2.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (183/247), 744.5 KiB    
+Retrieving: fontconfig-2.18.4-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (184/247),  70.9 KiB    
+Retrieving: libfontconfig1-2.18.4-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (185/247), 186.1 KiB    
+Retrieving: librist4-0.2.20-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (186/247), 143.0 KiB    
+Retrieving: libcups2-2.4.21-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (187/247), 332.5 KiB    
+Retrieving: libopenmpt0-0.8.11-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (188/247), 798.8 KiB    
+Retrieving: libsndfile1-1.2.2-9.2.x86_64 (openSUSE-Tumbleweed-Oss) (189/247), 212.4 KiB    
+Retrieving: xkeyboard-config-2.48-3.1.noarch (openSUSE-Tumbleweed-Oss) (190/247), 442.5 KiB    
+Retrieving: hwdata-0.414-1.1.noarch (openSUSE-Tumbleweed-Oss) (191/247),   1.7 MiB    
+Retrieving: liblilv-0-0-0.28.0-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (192/247),  54.4 KiB    
+Retrieving: libvulkan_lvp-26.2.8-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (193/247),   2.4 MiB    
+Retrieving: libXcursor1-1.2.3-1.8.x86_64 (openSUSE-Tumbleweed-Oss) (194/247),  31.6 KiB    
+Retrieving: libvdpau1-1.5-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (195/247),  21.9 KiB    
+Retrieving: libva-x11-2-2.24.1-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (196/247),  24.1 KiB    
+Retrieving: libXxf86vm1-1.1.7-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (197/247),  17.9 KiB    
+Retrieving: libXv1-1.0.13-1.7.x86_64 (openSUSE-Tumbleweed-Oss) (198/247),  18.0 KiB    
+Retrieving: libXtst6-1.2.6-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (199/247),  19.2 KiB    
+Retrieving: libXrandr2-1.5.5-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (200/247),  26.4 KiB    
+Retrieving: libXinerama1-1.1.6-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (201/247),  11.7 KiB    
+Retrieving: libXi6-1.8.4-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (202/247),  42.8 KiB    
+Retrieving: libglycin-2-0-2.2.6-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (203/247),   1.8 MiB    
+Retrieving: libcairo2-1.18.6-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (204/247), 612.9 KiB    
+Retrieving: libbluray4-1.5.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (205/247), 150.8 KiB    
+Retrieving: libass9-0.17.5-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (206/247), 124.5 KiB    
+Retrieving: libXft2-2.3.9-1.6.x86_64 (openSUSE-Tumbleweed-Oss) (207/247),  54.3 KiB    
+Retrieving: libpulse0-17.0-8.1.x86_64 (openSUSE-Tumbleweed-Oss) (208/247), 310.0 KiB    
+Retrieving: libxkbcommon0-1.13.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (209/247), 177.7 KiB    
+Retrieving: pciutils-3.15.0-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (210/247), 117.2 KiB    
+Retrieving: libavutil60-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (211/247), 380.5 KiB    
+Retrieving: Mesa-26.2.8-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (212/247),  63.6 KiB    
+Retrieving: Mesa-dri-26.2.8-1.3.x86_64 (openSUSE-Tumbleweed-Oss) (213/247),  11.3 MiB    
+Retrieving: libglvnd-1.7.0-2.5.x86_64 (openSUSE-Tumbleweed-Oss) (214/247), 388.0 KiB    
+Retrieving: Mesa-libEGL1-26.2.8-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (215/247), 197.5 KiB    
+Retrieving: libatspi0-2.62.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (216/247), 107.7 KiB    
+Retrieving: libgdk_pixbuf-2_0-0-2.44.8-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (217/247), 157.5 KiB    
+Retrieving: libcairo-gobject2-1.18.6-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (218/247),  22.4 KiB    
+Retrieving: libpango-1_0-0-1.58.3-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (219/247), 317.3 KiB    
+Retrieving: alsa-1.2.16.1-3.2.x86_64 (openSUSE-Tumbleweed-Oss) (220/247),   1.2 MiB    
+Retrieving: alsa-utils-1.2.16-1.4.x86_64 (openSUSE-Tumbleweed-Oss) (221/247),   1.2 MiB    
+Retrieving: libswscale9-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (222/247), 323.6 KiB    
+Retrieving: libswresample6-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (223/247),  75.2 KiB    
+Retrieving: Mesa-libGL1-26.2.8-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (224/247), 189.2 KiB    
+Retrieving: libatk-bridge-2_0-0-2.62.2-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (225/247),  89.5 KiB    
+Retrieving: librsvg-2-2-2.63.4-2.1.x86_64 (openSUSE-Tumbleweed-Oss) (226/247),   2.0 MiB    
+Retrieving: libavcodec62-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (227/247),   4.7 MiB    
+Retrieving: libgstallocators-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (228/247),  62.5 KiB    
+Retrieving: libcamera0_8-0.8.0-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (229/247), 676.3 KiB    
+Retrieving: glycin-loaders-2.2.6-2.2.x86_64 (openSUSE-Tumbleweed-Oss) (230/247),   3.6 MiB    
+Retrieving: libavformat62-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (231/247),   1.2 MiB    
+Retrieving: libgsttag-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (232/247), 153.0 KiB    
+Retrieving: gtk3-tools-3.24.52+git59.b30343717d-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (233/247),   1.4 MiB    
+Retrieving: libgtk-3-0-3.24.52+git59.b30343717d-1.2.x86_64 (openSUSE-Tumbleweed-Oss) (234/247),   3.0 MiB    
+Retrieving: libavfilter11-8.1.3-6.1.x86_64 (openSUSE-Tumbleweed-Oss) (235/247),   1.7 MiB    
+Retrieving: libgstaudio-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (236/247), 264.1 KiB    
+Retrieving: pipewire-spa-plugins-0_2-1.6.12-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (237/247),   1.9 MiB    
+Retrieving: libgstvideo-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (238/247), 356.2 KiB    
+Retrieving: gstreamer-plugins-base-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (239/247),   1.1 MiB    
+Retrieving: libgstpbutils-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (240/247), 151.1 KiB    
+Retrieving: libpipewire-0_3-0-1.6.12-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (241/247), 508.6 KiB    
+Retrieving: pipewire-modules-0_3-1.6.12-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (242/247), 983.5 KiB    
+Retrieving: libgstapp-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (243/247),  84.2 KiB    
+Retrieving: libgstgl-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (244/247), 275.8 KiB    
+Retrieving: libgstriff-1_0-0-1.28.10-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (245/247),  74.4 KiB    
+Retrieving: gstreamer-plugin-pipewire-1.6.12-1.1.x86_64 (openSUSE-Tumbleweed-Oss) (246/247), 265.0 KiB    
+Retrieving: altair-1.5.5-0.x86_64 (Plain RPM files cache) (247/247),  33.3 MiB    
+Altair-1.5.5-linux-x86_64-suse.rpm:
+    Package header is not signed!
+altair-1.5.5-0.x86_64 (Plain RPM files cache): Signature verification failed [6-File is unsigned]
+Accepting package despite the error. (--no-gpg-checks)
+
+
+Checking for file conflicts: [.......done]
+(  1/247) Installing: libopenh264-8-2.6.0-2.suse1699.10.x86_64 [..done]
+(  2/247) Installing: bubblewrap-0.13.1-1.1.x86_64 [..done]
+(  3/247) Installing: dbus-1-common-1.14.10-5.7.noarch [..
+/usr/sbin/useradd -r -c User for D-Bus -d /run/dbus -U messagebus -s /usr/sbin/nologin
+done]
+(  4/247) Installing: gtk3-data-3.24.52+git59.b30343717d-1.2.noarch [..done]
+(  5/247) Installing: gtk3-schema-3.24.52+git59.b30343717d-1.2.noarch [..done]
+(  6/247) Installing: hicolor-icon-theme-0.18-1.6.noarch [..done]
+(  7/247) Installing: libLerc4-4.2.0-1.2.x86_64 [..done]
+(  8/247) Installing: libSPIRV-Tools-2026_5_rc1-2026.5~rc1-1.1.x86_64 [..done]
+(  9/247) Installing: libSvtAv1Enc4-4.3.0-3.1.x86_64 [..done]
+( 10/247) Installing: libX11-data-1.8.14-2.1.noarch [..done]
+( 11/247) Installing: libXau6-1.0.12-3.1.x86_64 [..done]
+( 12/247) Installing: libabsl_raw_logging_internal2608_0_0-20260817.0-1.2.x86_64 [..done]
+( 13/247) Installing: libabsl_throw_delegate2608_0_0-20260817.0-1.2.x86_64 [..done]
+( 14/247) Installing: libasound2-1.2.16.1-3.2.x86_64 [..done]
+( 15/247) Installing: libavahi-common3-0.8-46.1.x86_64 [..done]
+( 16/247) Installing: libbluetooth3-5.88-2.2.x86_64 [..done]
+( 17/247) Installing: libbrotlicommon1-1.2.1-1.2.x86_64 [..done]
+( 18/247) Installing: libbs2b0-3.1.0-14.10.x86_64 [..done]
+( 19/247) Installing: libcjson1-1.7.19-3.3.x86_64 [..done]
+( 20/247) Installing: libcodec2-1_2-1.2.0-2.8.x86_64 [..done]
+( 21/247) Installing: libcom_err2-1.47.4-2.2.x86_64 [..done]
+( 22/247) Installing: libdatrie1-0.2.14-3.1.x86_64 [..done]
+( 23/247) Installing: libdav1d7-1.5.5-1.1.x86_64 [..done]
+( 24/247) Installing: libdialog15-1.3-14.2.x86_64 [..done]
+( 25/247) Installing: libdisplay-info3-0.3.0-2.6.x86_64 [..done]
+( 26/247) Installing: libdovi3-3.4.0-1.4.x86_64 [..done]
+( 27/247) Installing: libdrm2-2.4.134-2.3.x86_64 [..done]
+( 28/247) Installing: libebur128-1-1.2.6-2.8.x86_64 [..done]
+( 29/247) Installing: libedit0-20250104.3.1-1.6.x86_64 [..done]
+( 30/247) Installing: libelf1-0.196-2.2.x86_64 [..done]
+( 31/247) Installing: libepoxy0-1.5.10-3.1.x86_64 [..done]
+( 32/247) Installing: libexpat1-2.11.0-2.1.x86_64 [..done]
+( 33/247) Installing: libfdk-aac2-2.0.3-1.3.x86_64 [..done]
+( 34/247) Installing: libfftw3-3-3.3.11-1.2.x86_64 [..done]
+( 35/247) Installing: libfreeaptx0-0.2.2-2.2.x86_64 [..done]
+( 36/247) Installing: libfribidi0-1.0.17-1.1.x86_64 [..done]
+( 37/247) Installing: libgdbm6-1.26-1.6.x86_64 [..done]
+( 38/247) Installing: libgmodule-2_0-0-2.90.3-1.1.x86_64 [..done]
+( 39/247) Installing: libgobject-2_0-0-2.90.3-1.1.x86_64 [..done]
+( 40/247) Installing: libgomp1-16.2.1+git9901-1.2.x86_64 [..done]
+( 41/247) Installing: libgraphite2-3-1.3.15-1.4.x86_64 [..done]
+( 42/247) Installing: libgsm1-1.0.24-2.1.x86_64 [..done]
+( 43/247) Installing: libhwy1-1.4.0-4.1.x86_64 [..done]
+( 44/247) Installing: libjbig2-2.2-1.1.x86_64 [..done]
+( 45/247) Installing: libjpeg8-8.3.2-86.2.x86_64 [..done]
+( 46/247) Installing: libkeyutils1-1.6.3-7.10.x86_64 [..done]
+( 47/247) Installing: libkmod2-34.4-2.1.x86_64 [..done]
+( 48/247) Installing: liblc3-1-1.1.3-2.1.x86_64 [..done]
+( 49/247) Installing: liblcms2-2-2.20-1.2.x86_64 [..done]
+( 50/247) Installing: libldac2-2.0.2.6-1.2.x86_64 [..done]
+( 51/247) Installing: libleancrypto1-1.8.0-3.3.x86_64 [..done]
+( 52/247) Installing: libmpg123-0-1.34.1-1.1.x86_64 [..done]
+( 53/247) Installing: libmysofa1-1.3.5-1.2.x86_64 [..done]
+( 54/247) Installing: libnettle9-4.0-1.2.x86_64 [..done]
+( 55/247) Installing: liboapv11-1.1.3.0-1.2.x86_64 [..done]
+( 56/247) Installing: libogg0-1.3.6-1.6.x86_64 [..done]
+( 57/247) Installing: libopencore-amrnb0-0.1.6-1.12.x86_64 [..done]
+( 58/247) Installing: libopencore-amrwb0-0.1.6-1.12.x86_64 [..done]
+( 59/247) Installing: libopenjp2-7-2.5.4-2.7.x86_64 [..done]
+( 60/247) Installing: libopus0-1.6.1-2.1.x86_64 [..done]
+( 61/247) Installing: liborc-0_4-0-0.4.44-1.2.x86_64 [..done]
+( 62/247) Installing: libpci3-3.15.0-1.2.x86_64 [..done]
+( 63/247) Installing: libpciaccess0-0.19.1-1.1.x86_64 [..done]
+( 64/247) Installing: libpgm-5_3-0-5.3.128-3.6.x86_64 [..done]
+( 65/247) Installing: libpixman-1-0-0.46.4-2.6.x86_64 [..done]
+( 66/247) Installing: libpkgconf7-2.5.1-2.1.x86_64 [..done]
+( 67/247) Installing: libpng16-16-1.6.59-1.2.x86_64 [..done]
+( 68/247) Installing: librav1e0_8-0.8.1-3.2.x86_64 [..done]
+( 69/247) Installing: libsamplerate0-0.2.2-4.1.x86_64 [..done]
+( 70/247) Installing: libsbc1-2.2-2.1.x86_64 [..done]
+( 71/247) Installing: libseccomp2-2.6.2-2.1.x86_64 [..done]
+( 72/247) Installing: libserd-0-0-0.32.10-2.1.x86_64 [..done]
+( 73/247) Installing: libsharpyuv0-1.6.0-2.4.x86_64 [..done]
+( 74/247) Installing: libsodium26-1.0.22-2.2.x86_64 [..done]
+( 75/247) Installing: libspeex1-1.2.1-3.2.x86_64 [..done]
+( 76/247) Installing: libsrt1_5-1.5.7-1.2.x86_64 [..done]
+( 77/247) Installing: libssh-config-0.11.5-3.2.noarch [..done]
+( 78/247) Installing: libthai-data-0.1.30-1.6.x86_64 [..done]
+( 79/247) Installing: libtheoradec2-1.2.0-4.1.x86_64 [..done]
+( 80/247) Installing: libtwolame0-0.4.0-1.26.x86_64 [..done]
+( 81/247) Installing: libudfread3-1.2.0-1.6.x86_64 [..done]
+( 82/247) Installing: libunibreak6-6.1-1.6.x86_64 [..done]
+( 83/247) Installing: libunwind8-1.8.3-3.4.x86_64 [..done]
+( 84/247) Installing: libva2-2.24.1-1.2.x86_64 [..done]
+( 85/247) Installing: libverto1-0.3.2-4.1.x86_64 [..done]
+( 86/247) Installing: libvmaf3-3.2.1-1.2.x86_64 [..done]
+( 87/247) Installing: libvo-amrwbenc0-0.1.3+5-1.11.x86_64 [..done]
+( 88/247) Installing: libvpl2-2.17.0-1.3.x86_64 [..done]
+( 89/247) Installing: libvpx12-1.17.0-1.2.x86_64 [..done]
+( 90/247) Installing: libvulkan1-1.4.370-1.1.x86_64 [..done]
+( 91/247) Installing: libwayland-client0-1.26.0-1.3.x86_64 [..done]
+( 92/247) Installing: libwayland-egl1-1.26.0-1.3.x86_64 [..done]
+( 93/247) Installing: libxshmfence1-1.3.3-1.7.x86_64 [..done]
+( 94/247) Installing: libxvidcore4-1.3.7-4.6.x86_64 [..done]
+( 95/247) Installing: libyaml-0-2-0.2.5-2.12.x86_64 [..done]
+( 96/247) Installing: libzimg2-3.0.6+20260720.g1ad1895-1.2.x86_64 [..done]
+( 97/247) Installing: libzix-0-0-0.8.2-1.1.x86_64 [..done]
+( 98/247) Installing: perl-base-5.44.0-1.3.x86_64 [..done]
+( 99/247) Installing: pkgconf-m4-2.5.1-2.1.noarch [..done]
+(100/247) Installing: shared-mime-info-2.5.1-1.2.x86_64 [..done]
+(101/247) Installing: system-user-lp-20250822-3.1.noarch [..
+/usr/sbin/useradd -r -c Printing daemon -d /var/spool/lpd -U lp -s /usr/sbin/nologin
+/usr/sbin/usermod --expiredate 1 lp
+done]
+(102/247) Installing: tree-2.3.2-1.4.x86_64 [..done]
+(103/247) Installing: libdbus-1-3-1.14.10-5.7.x86_64 [..done]
+(104/247) Installing: libglslang16-16.7.0-3.1.x86_64 [..done]
+(105/247) Installing: libX11-xcb1-1.8.14-2.1.x86_64 [..done]
+(106/247) Installing: libxcb1-1.17.0-2.8.x86_64 [..done]
+(107/247) Installing: libabsl_strings_internal2608_0_0-20260817.0-1.2.x86_64 [..done]
+(108/247) Installing: libatopology2-1.2.16.1-3.2.x86_64 [..done]
+(109/247) Installing: alsa-ucm-conf-1.2.16.1-1.3.noarch [..done]
+(110/247) Installing: libbrotlienc1-1.2.1-1.2.x86_64 [..done]
+(111/247) Installing: libbrotlidec1-1.2.1-1.2.x86_64 [..done]
+(112/247) Installing: dialog-1.3-14.2.x86_64 [..done]
+(113/247) Installing: libgbm1-26.2.8-1.1.x86_64 [..done]
+(114/247) Installing: libdrm_amdgpu1-2.4.134-2.3.x86_64 [..done]
+(115/247) Installing: libLLVM23-23.1.8-1.1.x86_64 [.......done]
+(116/247) Installing: libdw1-0.196-2.2.x86_64 [..done]
+(117/247) Installing: librubberband3-4.0.0-1.6.x86_64 [..done]
+(118/247) Installing: libgdbm_compat4-1.26-1.6.x86_64 [..done]
+(119/247) Installing: libgudev-1_0-0-238-1.12.x86_64 [..done]
+(120/247) Installing: libgraphene-1_0-0-1.10.8-3.2.x86_64 [..done]
+(121/247) Installing: libatk-1_0-0-2.62.2-1.1.x86_64 [..done]
+(122/247) Installing: libvidstab1_2-1.1.2-1.2.x86_64 [..done]
+(123/247) Installing: libsoxr0-0.1.3-4.2.x86_64 [..done]
+(124/247) Installing: libyuv0-20261012+1e2e3a35-1.1.x86_64 [..done]
+(125/247) Installing: libtiff6-4.7.2-1.3.x86_64 [..done]
+(126/247) Installing: libmp3lame0-4.0-1.2.x86_64 [..done]
+(127/247) Installing: libhogweed7-4.0-1.2.x86_64 [..done]
+(128/247) Installing: libvorbis0-1.3.7-6.1.x86_64 [..done]
+(129/247) Installing: libtheoraenc2-1.2.0-4.1.x86_64 [..done]
+(130/247) Installing: libFLAC14-1.5.0-1.7.x86_64 [..done]
+(131/247) Installing: libdrm_intel1-2.4.134-2.3.x86_64 [..done]
+(132/247) Installing: pkgconf-2.5.1-2.1.x86_64 [..done]
+(133/247) Installing: libzvbi0-0.2.46-2.2.x86_64 [..done]
+(134/247) Installing: libwebp7-1.6.0-2.4.x86_64 [..done]
+(135/247) Installing: libthai0-0.1.30-1.6.x86_64 [..done]
+(136/247) Installing: libzmq5-4.3.5-1.12.x86_64 [..done]
+(137/247) Installing: libva-drm2-2.24.1-1.2.x86_64 [..done]
+(138/247) Installing: krb5-1.22.4-1.1.x86_64 [..done]
+(139/247) Installing: libaom3-3.15.2-1.2.x86_64 [..done]
+(140/247) Installing: libwayland-cursor0-1.26.0-1.3.x86_64 [..done]
+(141/247) Installing: libsord-0-0-0.16.22-1.4.x86_64 [..done]
+(142/247) Installing: gio-branding-openSUSE-42.1-6.8.noarch [..done]
+(143/247) Installing: libgio-2_0-0-2.90.3-1.1.x86_64 [..done]
+(144/247) Installing: glib2-tools-2.90.3-1.1.x86_64 [..done]
+(145/247) Installing: cups-config-2.4.21-2.1.x86_64 [..done]
+(146/247) Installing: libavahi-client3-0.8-46.1.x86_64 [..done]
+(147/247) Installing: libshaderc_shared1-2026.5-1.1.x86_64 [..done]
+(148/247) Installing: libxcb-xfixes0-1.17.0-2.8.x86_64 [..done]
+(149/247) Installing: libxcb-sync1-1.17.0-2.8.x86_64 [..done]
+(150/247) Installing: libxcb-shm0-1.17.0-2.8.x86_64 [..done]
+(151/247) Installing: libxcb-render0-1.17.0-2.8.x86_64 [..done]
+(152/247) Installing: libxcb-randr0-1.17.0-2.8.x86_64 [..done]
+(153/247) Installing: libxcb-present0-1.17.0-2.8.x86_64 [..done]
+(154/247) Installing: libxcb-glx0-1.17.0-2.8.x86_64 [..done]
+(155/247) Installing: libxcb-dri3-0-1.17.0-2.8.x86_64 [..done]
+(156/247) Installing: libX11-6-1.8.14-2.1.x86_64 [..done]
+(157/247) Installing: libabsl_strings2608_0_0-20260817.0-1.2.x86_64 [..done]
+(158/247) Installing: libjxl0_13-0.13.0-1.1.x86_64 [..done]
+(159/247) Installing: libheif1-1.23.7-2.1.x86_64 [..done]
+(160/247) Installing: libfreetype6-2.15.0-2.2.x86_64 [..done]
+(161/247) Installing: libcamera-base0_8-0.8.0-1.1.x86_64 [..done]
+(162/247) Installing: perl-5.44.0-1.3.x86_64 [.....done]
+(163/247) Installing: libspandsp4-3.1.2-1.1.x86_64 [..done]
+(164/247) Installing: libgnutls30-3.8.13-5.2.x86_64 [..done]
+(165/247) Installing: libvorbisfile3-1.3.7-6.1.x86_64 [..done]
+(166/247) Installing: libvorbisenc2-1.3.7-6.1.x86_64 [..done]
+(167/247) Installing: pkgconf-pkg-config-2.5.1-2.1.x86_64 [..done]
+(168/247) Installing: libwebpmux3-1.6.0-2.4.x86_64 [..done]
+(169/247) Installing: libssh4-0.11.5-3.2.x86_64 [..done]
+(170/247) Installing: libsratom-0-0-0.6.22-2.1.x86_64 [..done]
+(171/247) Installing: libgstreamer-1_0-0-1.28.10-1.1.x86_64 [..done]
+(172/247) Installing: gstreamer-1.28.10-1.1.x86_64 [..
+/usr/libexec/gstreamer-1.0/gst-ptp-helper: setting to root:root 0755 "cap_net_bind_service=ep". (missing capabilities)
+done]
+(173/247) Installing: libcolord2-1.4.8-3.2.x86_64 [..done]
+(174/247) Installing: gdk-pixbuf-query-loaders-2.44.8-1.2.x86_64 [..done]
+(175/247) Installing: libplacebo387-7.387.0-1.2.x86_64 [..done]
+(176/247) Installing: Mesa-vulkan-device-select-26.2.8-1.3.x86_64 [..done]
+(177/247) Installing: libXrender1-0.9.13-1.1.x86_64 [..done]
+(178/247) Installing: libXfixes3-6.0.2-2.6.x86_64 [..done]
+(179/247) Installing: libXext6-1.3.7-1.6.x86_64 [..done]
+(180/247) Installing: libXdamage1-1.1.7-1.6.x86_64 [..done]
+(181/247) Installing: libXcomposite1-0.4.7-1.6.x86_64 [..done]
+(182/247) Installing: libwebrtc-audio-processing-2-1-2.1+git.4-2.8.x86_64 [..done]
+(183/247) Installing: libharfbuzz0-15.2.0-1.2.x86_64 [..done]
+(184/247) Installing: fontconfig-2.18.4-2.1.x86_64 [..done]
+(185/247) Installing: libfontconfig1-2.18.4-2.1.x86_64 [..done]
+(186/247) Installing: librist4-0.2.20-1.3.x86_64 [..done]
+(187/247) Installing: libcups2-2.4.21-2.1.x86_64 [..done]
+(188/247) Installing: libopenmpt0-0.8.11-1.1.x86_64 [..done]
+(189/247) Installing: libsndfile1-1.2.2-9.2.x86_64 [..done]
+(190/247) Installing: xkeyboard-config-2.48-3.1.noarch [..done]
+(191/247) Installing: hwdata-0.414-1.1.noarch [..done]
+(192/247) Installing: liblilv-0-0-0.28.0-2.1.x86_64 [..done]
+(193/247) Installing: libvulkan_lvp-26.2.8-1.3.x86_64 [..done]
+(194/247) Installing: libXcursor1-1.2.3-1.8.x86_64 [..done]
+(195/247) Installing: libvdpau1-1.5-6.1.x86_64 [..done]
+(196/247) Installing: libva-x11-2-2.24.1-1.2.x86_64 [..done]
+(197/247) Installing: libXxf86vm1-1.1.7-1.6.x86_64 [..done]
+(198/247) Installing: libXv1-1.0.13-1.7.x86_64 [..done]
+(199/247) Installing: libXtst6-1.2.6-1.1.x86_64 [..done]
+(200/247) Installing: libXrandr2-1.5.5-1.6.x86_64 [..done]
+(201/247) Installing: libXinerama1-1.1.6-1.6.x86_64 [..done]
+(202/247) Installing: libXi6-1.8.4-1.2.x86_64 [..done]
+(203/247) Installing: libglycin-2-0-2.2.6-2.2.x86_64 [..done]
+(204/247) Installing: libcairo2-1.18.6-1.2.x86_64 [..done]
+(205/247) Installing: libbluray4-1.5.2-1.1.x86_64 [..done]
+(206/247) Installing: libass9-0.17.5-2.1.x86_64 [..done]
+(207/247) Installing: libXft2-2.3.9-1.6.x86_64 [..done]
+(208/247) Installing: libpulse0-17.0-8.1.x86_64 [..done]
+(209/247) Installing: libxkbcommon0-1.13.3-1.1.x86_64 [..done]
+(210/247) Installing: pciutils-3.15.0-1.2.x86_64 [..done]
+(211/247) Installing: libavutil60-8.1.3-6.1.x86_64 [..done]
+(212/247) Installing: Mesa-26.2.8-1.1.x86_64 [..done]
+(213/247) Installing: Mesa-dri-26.2.8-1.3.x86_64 [...done]
+(214/247) Installing: libglvnd-1.7.0-2.5.x86_64 [..done]
+(215/247) Installing: Mesa-libEGL1-26.2.8-1.1.x86_64 [..done]
+(216/247) Installing: libatspi0-2.62.2-1.1.x86_64 [..done]
+(217/247) Installing: libgdk_pixbuf-2_0-0-2.44.8-1.2.x86_64 [..done]
+(218/247) Installing: libcairo-gobject2-1.18.6-1.2.x86_64 [..done]
+(219/247) Installing: libpango-1_0-0-1.58.3-1.1.x86_64 [..done]
+(220/247) Installing: alsa-1.2.16.1-3.2.x86_64 [..
+Updating /etc/sysconfig/sound ...
+done]
+(221/247) Installing: alsa-utils-1.2.16-1.4.x86_64 [..done]
+(222/247) Installing: libswscale9-8.1.3-6.1.x86_64 [..done]
+(223/247) Installing: libswresample6-8.1.3-6.1.x86_64 [..done]
+(224/247) Installing: Mesa-libGL1-26.2.8-1.1.x86_64 [..done]
+(225/247) Installing: libatk-bridge-2_0-0-2.62.2-1.1.x86_64 [..done]
+(226/247) Installing: librsvg-2-2-2.63.4-2.1.x86_64 [..done]
+(227/247) Installing: libavcodec62-8.1.3-6.1.x86_64 [..done]
+(228/247) Installing: libgstallocators-1_0-0-1.28.10-1.1.x86_64 [..done]
+(229/247) Installing: libcamera0_8-0.8.0-1.1.x86_64 [..done]
+(230/247) Installing: glycin-loaders-2.2.6-2.2.x86_64 [..done]
+(231/247) Installing: libavformat62-8.1.3-6.1.x86_64 [..done]
+(232/247) Installing: libgsttag-1_0-0-1.28.10-1.1.x86_64 [..done]
+(233/247) Installing: gtk3-tools-3.24.52+git59.b30343717d-1.2.x86_64 [..done]
+(234/247) Installing: libgtk-3-0-3.24.52+git59.b30343717d-1.2.x86_64 [..done]
+(235/247) Installing: libavfilter11-8.1.3-6.1.x86_64 [..done]
+(236/247) Installing: libgstaudio-1_0-0-1.28.10-1.1.x86_64 [..done]
+(237/247) Installing: pipewire-spa-plugins-0_2-1.6.12-1.1.x86_64 [..done]
+(238/247) Installing: libgstvideo-1_0-0-1.28.10-1.1.x86_64 [..done]
+(239/247) Installing: gstreamer-plugins-base-1.28.10-1.1.x86_64 [..done]
+(240/247) Installing: libgstpbutils-1_0-0-1.28.10-1.1.x86_64 [..done]
+(241/247) Installing: libpipewire-0_3-0-1.6.12-1.1.x86_64 [..done]
+(242/247) Installing: pipewire-modules-0_3-1.6.12-1.1.x86_64 [..done]
+(243/247) Installing: libgstapp-1_0-0-1.28.10-1.1.x86_64 [..done]
+(244/247) Installing: libgstgl-1_0-0-1.28.10-1.1.x86_64 [..done]
+(245/247) Installing: libgstriff-1_0-0-1.28.10-1.1.x86_64 [..done]
+(246/247) Installing: gstreamer-plugin-pipewire-1.6.12-1.1.x86_64 [..done]
+(247/247) Installing: altair-1.5.5-0.x86_64 [........
+cp: cannot create regular file '/etc/systemd/system/altair.service': No such file or directory
+/var/tmp/rpm-tmp.m1yn4i: line 5: systemctl: command not found
+/var/tmp/rpm-tmp.m1yn4i: line 6: systemctl: command not found
+/var/tmp/rpm-tmp.m1yn4i: line 7: systemctl: command not found
+/var/tmp/rpm-tmp.m1yn4i: line 8: update-desktop-database: command not found
+warning: %post(altair-1.5.5-0.x86_64) scriptlet failed, exit status 127
+done]
+Running post-transaction scripts [...done]
+lrwxrwxrwx 1 root root  24 Dec 26 04:42 /usr/bin/altair -> /usr/share/altair/altair
+-rw-r--r-- 1 root root 193 Dec 26 04:42 /usr/share/applications/altair-link.desktop
+-rw-r--r-- 1 root root 437 Dec 26 04:42 /usr/share/applications/altair.desktop
+ldd: warning: you do not have execution permission for `/usr/share/altair/lib/librustdesk.so'
+1.5.5
+rc 0
