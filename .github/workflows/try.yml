@@ -15,7 +15,7 @@ jobs:
           cp -R /tmp/m/Altair.app /Applications/; hdiutil detach /tmp/m
           {
             codesign --verify --deep --strict --verbose=2 /Applications/Altair.app; codesign -dv /Applications/Altair.app
-            lipo -archs /Applications/Altair.app/Contents/MacOS/{Altair,service}
+            lipo -archs /Applications/Altair.app/Contents/MacOS/Altair
             otool -L /Applications/Altair.app/Contents/MacOS/service | grep -vE "/usr/lib|/System"
             /usr/libexec/PlistBuddy -c Print /Applications/Altair.app/Contents/Info.plist
             grep -rl RustDesk /Applications/Altair.app/Contents --include=*.plist --include=*.strings
